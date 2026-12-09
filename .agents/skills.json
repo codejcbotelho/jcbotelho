@@ -1,0 +1,16 @@
+{
+  "inherits": [
+    {
+      "path": "../skills/skills.json",
+      "include_only": [
+        "aws-solutions-architect",
+        "cx-ui-ux",
+        "cyber-security-appsec",
+        "qa-engineer",
+        "seo-and-ai-search",
+        "skills-sync",
+        "ui-motion-and-visual-styles"
+      ]
+    }
+  ]
+}

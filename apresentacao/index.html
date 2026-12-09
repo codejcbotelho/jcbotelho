@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>JC Botelho — Apresentação Executiva de Carreira</title>
+  <meta name="description"
+    content="Apresentação interativa em formato de slides da trajetória profissional, envolvimentos, resultados e visão de futuro de João Claudio Botelho Rosa (JC Botelho).">
+  <meta name="author" content="João Claudio Botelho Rosa">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#000D26">
+
+  <!-- Open Graph (para compartilhamento privado/direto) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="JC Botelho — Apresentação Executiva">
+  <meta property="og:description"
+    content="Trajetória, envolvimentos, resultados e visão de futuro de João Claudio Botelho Rosa.">
+  <meta property="og:image" content="https://jcbotelho.com/assets/images/jc-botelho.jpeg">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="deck.css">
+</head>
+
+<body data-slide="0" data-direction="next">
+  <a href="#deck-main" class="skip-link">Ir para o conteúdo do slide</a>
+
+  <!-- =========================================================
+       STAGE CONTÍNUO — GRAINY GRADIENT + FIO CONDUTOR PARALLAX
+       Permanece persistente entre todos os 6 slides para gerar
+       continuidade orgânica e profundidade cinematográfica.
+       ========================================================= -->
+  <div class="ambient-stage" id="ambientStage" aria-hidden="true">
+    <!-- Camada 1: Orbs de Gradiente Azul Escuro Itaú (morph contínuo GPU) -->
+    <div class="gradient-field">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+      <div class="gradient-orb orb-4"></div>
+    </div>
+
+    <!-- Camada 2: Malha Arquitetônica Sutil (parallax suave) -->
+    <div class="grid-parallax"></div>
+
+    <!-- Camada 3: Fio Condutor Contínuo (canvas panorâmico 600% que conecta os 6 slides) -->
+    <div class="continuity-track">
+      <svg class="continuity-svg" viewBox="0 0 6000 1000" preserveAspectRatio="none" focusable="false">
+        <defs>
+          <linearGradient id="ribbonMain" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.10" />
+            <stop offset="16%" stop-color="#60A5FA" stop-opacity="0.34" />
+            <stop offset="33%" stop-color="#2563EB" stop-opacity="0.28" />
+            <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.34" />
+            <stop offset="66%" stop-color="#1D4ED8" stop-opacity="0.28" />
+            <stop offset="84%" stop-color="#60A5FA" stop-opacity="0.38" />
+            <stop offset="100%" stop-color="#EC7000" stop-opacity="0.45" />
+          </linearGradient>
+          <linearGradient id="ribbonSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.06" />
+            <stop offset="25%" stop-color="#93C5FD" stop-opacity="0.16" />
+            <stop offset="50%" stop-color="#EC7000" stop-opacity="0.16" />
+            <stop offset="75%" stop-color="#60A5FA" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.10" />
+          </linearGradient>
+        </defs>
+
+        <!-- Linha de fluxo principal conectando Capa -> Futuro -->
+        <path
+          d="M -100,500 C 320,500 500,500 720,440 C 1020,360 1240,660 1650,620 C 2060,580 2260,330 2720,380 C 3180,430 3380,680 3850,590 C 4300,500 4540,260 5020,340 C 5420,405 5680,490 6100,430"
+          fill="none" stroke="url(#ribbonMain)" stroke-width="1.6" />
+
+        <!-- Linha secundária de eco / profundidade -->
+        <path
+          d="M -100,540 C 380,565 620,470 960,520 C 1340,575 1540,700 1980,585 C 2420,470 2680,445 3140,545 C 3600,645 3900,450 4380,470 C 4860,490 5260,610 6100,485"
+          fill="none" stroke="url(#ribbonSoft)" stroke-width="1.1" stroke-dasharray="6 10" />
+
+        <!-- Eixo horizontal de referência executiva -->
+        <line x1="0" y1="500" x2="6000" y2="500" stroke="rgba(147, 197, 253, 0.06)" stroke-width="1" />
+
+        <!-- Nós sutis de passagem entre capítulos (Slide 1 já usa a bolinha central do monograma) -->
+        <circle cx="1500" cy="616" r="3.5" fill="#60A5FA" fill-opacity="0.55" />
+        <circle cx="2500" cy="390" r="3.5" fill="#93C5FD" fill-opacity="0.55" />
+        <circle cx="3500" cy="612" r="3.5" fill="#38BDF8" fill-opacity="0.55" />
+        <circle cx="4500" cy="336" r="3.5" fill="#60A5FA" fill-opacity="0.60" />
+        <circle cx="5500" cy="442" r="4" fill="#EC7000" fill-opacity="0.70" />
+      </svg>
+    </div>
+
+    <!-- Camada 4: Granulação Analógica Autêntica (Grainy Gradient) -->
+    <div class="grain-overlay"></div>
+
+    <!-- Camada 5: Vinheta Profunda de Enquadramento -->
+    <div class="vignette-overlay"></div>
+  </div>
+
+  <!-- =========================================================
+       HUD SUPERIOR (MINIMALISTA & EXECUTIVO)
+       ========================================================= -->
+  <header class="deck-header" role="banner">
+    <div class="deck-header-left">
+      <button type="button" class="brand-home-btn" id="brandHomeBtn" aria-label="Voltar para o Slide 1: Capa">
+        <span class="brand-monogram" aria-hidden="true">
+          <span>J</span><span class="brand-dot"></span><span>C</span>
+        </span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-meta">Apresentação Executiva</span>
+      </button>
+    </div>
+
+    <div class="deck-header-center" aria-hidden="true">
+      <span class="hud-chapter-index" id="hudChapterIndex">01</span>
+      <span class="hud-chapter-sep">/ 06</span>
+      <span class="hud-chapter-dash"></span>
+      <span class="hud-chapter-name" id="hudChapterName">Capa</span>
+    </div>
+
+    <div class="deck-header-right">
+      <button type="button" class="hud-icon-btn" id="overviewBtn" aria-label="Abrir visão geral dos slides (tecla O)"
+        title="Visão Geral (O)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" />
+          <rect x="14" y="3" width="7" height="7" />
+          <rect x="3" y="14" width="7" height="7" />
+          <rect x="14" y="14" width="7" height="7" />
+        </svg>
+        <span class="hud-btn-label">Índice</span>
+      </button>
+
+      <button type="button" class="hud-icon-btn" id="fullscreenBtn" aria-label="Alternar tela cheia (tecla F)"
+        title="Tela Cheia (F)">
+        <svg class="icon-expand" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="1.8" aria-hidden="true">
+          <polyline points="15 3 21 3 21 9" />
+          <polyline points="9 21 3 21 3 15" />
+          <line x1="21" y1="3" x2="14" y2="10" />
+          <line x1="3" y1="21" x2="10" y2="14" />
+        </svg>
+        <svg class="icon-compress" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="1.8" aria-hidden="true">
+          <polyline points="4 14 10 14 10 20" />
+          <polyline points="20 10 14 10 14 4" />
+          <line x1="14" y1="10" x2="21" y2="3" />
+          <line x1="3" y1="21" x2="10" y2="14" />
+        </svg>
+        <span class="hud-btn-label">Tela Cheia</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Região acessível para leitura de transição de slides -->
+  <div class="sr-only" id="slideAnnouncer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- =========================================================
+       DECK PRINCIPAL — 6 SLIDES COM MOTION CHOREOGRAPHY
+       ========================================================= -->
+  <main class="deck-viewport" id="deck-main" role="region" aria-roledescription="apresentação de slides"
+    aria-label="Currículo em Slides — JC Botelho">
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 01 — CAPA (JC COM A BOLINHA NO MEIO)           ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-cover is-active" id="slide-1" data-index="0" data-slug="capa" data-title="Capa"
+      role="group" aria-roledescription="slide" aria-label="Slide 1 de 6: Capa">
+      <div class="slide-inner cover-inner">
+        <div class="cover-frame" aria-hidden="true">
+          <span class="frame-corner corner-tl"></span>
+          <span class="frame-corner corner-tr"></span>
+          <span class="frame-corner corner-bl"></span>
+          <span class="frame-corner corner-br"></span>
+        </div>
+
+        <div class="cover-eyebrow motion-item" style="--stagger: 0">
+          <span class="eyebrow-line"></span>
+          <span>Currículo Executivo · Portfólio de Trajetória</span>
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <h1 class="cover-monogram motion-item" style="--stagger: 1" aria-label="JC — João Claudio Botelho Rosa">
+          <span class="mono-letter mono-j">J</span>
+          <span class="mono-orb-wrap" aria-hidden="true">
+            <span class="mono-orb-ring"></span>
+            <span class="mono-orb-halo"></span>
+            <span class="mono-orb-core"></span>
+          </span>
+          <span class="mono-letter mono-c">C</span>
+        </h1>
+
+        <div class="cover-identity motion-item" style="--stagger: 2">
+          <p class="cover-name">João Claudio Botelho Rosa</p>
+          <p class="cover-role">Coordenador de Tecnologia · Engenharia, Arquitetura &amp; Liderança</p>
+        </div>
+
+        <div class="cover-cta-row motion-item" style="--stagger: 3">
+          <button type="button" class="btn-start-deck" id="startDeckBtn">
+            <span>Iniciar Apresentação</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+          <div class="keyboard-hint" aria-hidden="true">
+            <kbd>←</kbd>
+            <kbd>→</kbd>
+            <span>navegue pelas setas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 02 — QUEM SOU EU                               ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-about" id="slide-2" data-index="1" data-slug="quem-sou-eu" data-title="Quem sou eu"
+      role="group" aria-roledescription="slide" aria-label="Slide 2 de 6: Quem sou eu" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="about-layout">
+          <!-- Coluna Esquerda: Retrato & Ficha Executiva -->
+          <aside class="about-profile motion-item" style="--stagger: 0">
+            <div class="profile-frame">
+              <img src="../assets/images/jc-botelho.jpeg"
+                alt="Retrato profissional de João Claudio Botelho Rosa (JC Botelho)" width="320" height="320"
+                loading="eager">
+              <div class="profile-frame-accent" aria-hidden="true"></div>
+            </div>
+
+            <div class="profile-meta-list">
+              <div class="profile-meta-row">
+                <span class="meta-label">Atuação Atual</span>
+                <span class="meta-value">Coordenador de Sistemas · Itaú Unibanco</span>
+              </div>
+              <div class="profile-meta-row">
+                <span class="meta-label">Experiência</span>
+                <span class="meta-value">+10 anos em Engenharia &amp; Liderança</span>
+              </div>
+              <div class="profile-meta-row">
+                <span class="meta-label">Formação</span>
+                <span class="meta-value">MBA FIAP · Sistemas de Informação UNIP</span>
+              </div>
+              <div class="profile-meta-row">
+                <span class="meta-label">Base</span>
+                <span class="meta-value">São Paulo, SP · Brasil</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Coluna Direita: Narrativa & Pilares -->
+          <div class="about-narrative">
+            <div class="slide-eyebrow motion-item" style="--stagger: 0">
+              <span class="eyebrow-num">02</span>
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span class="eyebrow-label">Quem sou eu</span>
+            </div>
+
+            <h2 class="slide-headline motion-item" style="--stagger: 1">
+              Tecnologia de missão crítica,<br>
+              <span class="text-gradient-blue">liderança técnica</span> e visão de produto.
+            </h2>
+
+            <p class="slide-lead motion-item" style="--stagger: 2">
+              Sou <strong>João Claudio Botelho Rosa</strong> — profissional de tecnologia com trajetória construída do
+              código hands-on à coordenação estratégica de squads de engenharia no maior banco da América Latina.
+              Conecto arquitetura cloud-native, excelência operacional e repertório criativo para transformar desafios
+              complexos em entregas consistentes.
+            </p>
+
+            <div class="identity-pillars motion-item" style="--stagger: 3">
+              <article class="pillar-card">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <h3>Liderança &amp; Pessoas</h3>
+                <p>Desenvolvimento de talentos, direcionamento de squads multidisciplinares e alinhamento executivo.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                  </svg>
+                </div>
+                <h3>Engenharia &amp; Cloud</h3>
+                <p>Sistemas distribuídos, AWS, microsserviços, CI/CD e observabilidade em escala bancária.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                  </svg>
+                </div>
+                <h3>Visão Criativa</h3>
+                <p>Perfil construtor que une engenharia de software, IA aplicada e produção autoral independente.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 03 — HISTÓRIA                                  ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-history" id="slide-3" data-index="2" data-slug="historia" data-title="História"
+      role="group" aria-roledescription="slide" aria-label="Slide 3 de 6: História" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-top-header">
+          <div>
+            <div class="slide-eyebrow motion-item" style="--stagger: 0">
+              <span class="eyebrow-num">03</span>
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span class="eyebrow-label">História</span>
+            </div>
+            <h2 class="slide-headline motion-item" style="--stagger: 1">
+              Evolução contínua:<br>
+              <span class="text-gradient-blue">da base técnica à liderança executiva</span>.
+            </h2>
+          </div>
+          <p class="slide-aside-note motion-item" style="--stagger: 2">
+            Uma jornada de progressão consistente, marcada por aprendizado acelerado, profundidade técnica e ampliação
+            de escopo estratégico.
+          </p>
+        </div>
+
+        <!-- Linha do tempo horizontal contínua -->
+        <div class="journey-rail-wrap">
+          <div class="journey-rail-line" aria-hidden="true">
+            <span class="journey-rail-fill"></span>
+          </div>
+
+          <ol class="journey-grid">
+            <li class="journey-node motion-item" style="--stagger: 2">
+              <div class="node-marker">
+                <span class="node-dot"></span>
+                <span class="node-year">2010 — 2015</span>
+              </div>
+              <div class="node-card">
+                <span class="node-badge">Fundação</span>
+                <h3>Grupo Jardins &amp; UNIP</h3>
+                <p class="node-role">Instrutor &amp; Estagiário Dev Web · Bacharelado SI</p>
+                <p class="node-desc">
+                  Primeiros sistemas web em produção (PHP, MySQL, JS) aliados à docência em tecnologia e graduação em
+                  Sistemas de Informação.
+                </p>
+              </div>
+            </li>
+
+            <li class="journey-node motion-item" style="--stagger: 3">
+              <div class="node-marker">
+                <span class="node-dot"></span>
+                <span class="node-year">2015 — 2018</span>
+              </div>
+              <div class="node-card">
+                <span class="node-badge">Consolidação</span>
+                <h3>MDF Tecnologia</h3>
+                <p class="node-role">Programador PHP → Desenvolvedor Full Stack</p>
+                <p class="node-desc">
+                  Atuação ponta a ponta do levantamento de requisitos à entrega em nuvem AWS, consolidando arquitetura
+                  web com Angular, Vue e bancos relacionais.
+                </p>
+              </div>
+            </li>
+
+            <li class="journey-node motion-item" style="--stagger: 4">
+              <div class="node-marker">
+                <span class="node-dot"></span>
+                <span class="node-year">2018 — 2024</span>
+              </div>
+              <div class="node-card">
+                <span class="node-badge">Aceleração</span>
+                <h3>Redecard (Rede Itaú)</h3>
+                <p class="node-role">Jr → Pleno → Sênior → Coordenador · MBA FIAP</p>
+                <p class="node-desc">
+                  Crescimento contínuo em 4 níveis na mesma estrutura. Liderança técnica em sistemas de alta
+                  disponibilidade, AWS em larga escala, CI/CD e MBA em Business Administration.
+                </p>
+              </div>
+            </li>
+
+            <li class="journey-node is-current motion-item" style="--stagger: 5">
+              <div class="node-marker">
+                <span class="node-dot is-highlight"></span>
+                <span class="node-year">2024 — Atual</span>
+              </div>
+              <div class="node-card is-featured">
+                <span class="node-badge is-accent">Momento Atual</span>
+                <h3>Itaú Unibanco</h3>
+                <p class="node-role">Coordenador de Sistemas</p>
+                <p class="node-desc">
+                  Liderança técnica e estratégica de squads multidisciplinares na evolução de sistemas críticos,
+                  impulsionando observabilidade, automação e entregas orientadas a negócio.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 04 — ENVOLVIMENTOS                             ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-involvements" id="slide-4" data-index="3" data-slug="envolvimentos"
+      data-title="Envolvimentos" role="group" aria-roledescription="slide" aria-label="Slide 4 de 6: Envolvimentos"
+      aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-top-header">
+          <div>
+            <div class="slide-eyebrow motion-item" style="--stagger: 0">
+              <span class="eyebrow-num">04</span>
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span class="eyebrow-label">Envolvimentos</span>
+            </div>
+            <h2 class="slide-headline motion-item" style="--stagger: 1">
+              Frentes de atuação,<br>
+              <span class="text-gradient-blue">governança e ecossistema</span>.
+            </h2>
+          </div>
+          <p class="slide-aside-note motion-item" style="--stagger: 2">
+            Onde concentro energia técnica, liderança transversal e construção de iniciativas de alto valor.
+          </p>
+        </div>
+
+        <div class="involvement-grid">
+          <article class="involvement-card motion-item" style="--stagger: 2">
+            <div class="inv-card-top">
+              <span class="inv-index">01</span>
+              <span class="inv-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="3" width="20" height="7" />
+                  <rect x="2" y="14" width="20" height="7" />
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5" />
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5" />
+                </svg>
+              </span>
+            </div>
+            <h3>Squads &amp; Sistemas Críticos</h3>
+            <p>
+              Direção técnica de squads multidisciplinares, priorização estratégica de backlog, interface direta com
+              negócio e produto, e desenvolvimento contínuo de engenheiros.
+            </p>
+            <div class="inv-tags">
+              <span>Gestão de Squads</span>
+              <span>Mentoria</span>
+              <span>Roadmap Executivo</span>
+            </div>
+          </article>
+
+          <article class="involvement-card motion-item" style="--stagger: 3">
+            <div class="inv-card-top">
+              <span class="inv-index">02</span>
+              <span class="inv-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                </svg>
+              </span>
+            </div>
+            <h3>Arquitetura Cloud &amp; Confiabilidade</h3>
+            <p>
+              Desenho de arquiteturas cloud-native em AWS (ECS, EKS, Lambda, API Gateway, CloudFront, RDS), pipelines
+              CI/CD e cultura de observabilidade com Grafana e Prometheus.
+            </p>
+            <div class="inv-tags">
+              <span>AWS Cloud</span>
+              <span>CI/CD</span>
+              <span>Observabilidade</span>
+            </div>
+          </article>
+
+          <article class="involvement-card motion-item" style="--stagger: 4">
+            <div class="inv-card-top">
+              <span class="inv-index">03</span>
+              <span class="inv-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </span>
+            </div>
+            <h3>IA Generativa &amp; Aceleração de Engenharia</h3>
+            <p>
+              Exploração prática e adoção de LLMs, agentes e automações inteligentes no ciclo de desenvolvimento para
+              elevar produtividade, qualidade de código e velocidade de entrega.
+            </p>
+            <div class="inv-tags">
+              <span>GenAI &amp; LLMs</span>
+              <span>Automação</span>
+              <span>Modernização</span>
+            </div>
+          </article>
+
+          <article class="involvement-card motion-item" style="--stagger: 5">
+            <div class="inv-card-top">
+              <span class="inv-index">04</span>
+              <span class="inv-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </span>
+            </div>
+            <h3>Produtos Digitais &amp; Projetos Autorais</h3>
+            <p>
+              Criação ponta a ponta fora do horário corporativo: plataforma financeira FinSis, jogo indie 3D Torô-Dêdo e
+              iniciativas autorais no audiovisual, quadrinhos e mercado editorial.
+            </p>
+            <div class="inv-tags">
+              <span>FinSis</span>
+              <span>Torô-Dêdo 3D</span>
+              <span>Autoria Digital</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 05 — RESULTADOS                                ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-results" id="slide-5" data-index="4" data-slug="resultados" data-title="Resultados"
+      role="group" aria-roledescription="slide" aria-label="Slide 5 de 6: Resultados" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-top-header">
+          <div>
+            <div class="slide-eyebrow motion-item" style="--stagger: 0">
+              <span class="eyebrow-num">05</span>
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span class="eyebrow-label">Resultados</span>
+            </div>
+            <h2 class="slide-headline motion-item" style="--stagger: 1">
+              Impacto consistente,<br>
+              <span class="text-gradient-blue">escala e entrega comprovada</span>.
+            </h2>
+          </div>
+          <p class="slide-aside-note motion-item" style="--stagger: 2">
+            Indicadores de trajetória e pilares de resultado — estrutura preparada para destacar métricas específicas de
+            cada ciclo e entrega.
+          </p>
+        </div>
+
+        <!-- KPI Strip com números tabulares -->
+        <div class="kpi-strip motion-item" style="--stagger: 2">
+          <div class="kpi-block">
+            <div class="kpi-value">+10<span class="kpi-unit">anos</span></div>
+            <div class="kpi-label">Engenharia &amp; Liderança</div>
+            <p class="kpi-sub">Atuação contínua em software de alta disponibilidade e escala financeira.</p>
+          </div>
+
+          <div class="kpi-block is-accent">
+            <div class="kpi-value">4<span class="kpi-unit">níveis</span></div>
+            <div class="kpi-label">Progressão na Rede Itaú</div>
+            <p class="kpi-sub">De Analista Júnior a Coordenador de Sistemas por entrega sustentada.</p>
+          </div>
+
+          <div class="kpi-block">
+            <div class="kpi-value">6<span class="kpi-unit">+</span></div>
+            <div class="kpi-label">Produtos &amp; Obras Publicadas</div>
+            <p class="kpi-sub">Ecossistema próprio em produção unindo SaaS, 3D, cinema, HQ e editorial.</p>
+          </div>
+        </div>
+
+        <!-- Cases de Impacto (Contexto -> Valor Entregue) -->
+        <div class="impact-cases">
+          <article class="impact-card motion-item" style="--stagger: 3">
+            <div class="impact-head">
+              <span class="impact-tag">Operação &amp; Resiliência</span>
+              <span class="impact-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Modernização Cloud &amp; Observabilidade</h3>
+            <p>
+              Implantação de esteiras CI/CD, automação de testes e telemetria contínua, elevando confiabilidade,
+              visibilidade operacional e cadência segura de deploys em sistemas críticos.
+            </p>
+          </article>
+
+          <article class="impact-card motion-item" style="--stagger: 4">
+            <div class="impact-head">
+              <span class="impact-tag">Liderança &amp; Negócio</span>
+              <span class="impact-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Alinhamento Engenharia ↔ Produto</h3>
+            <p>
+              Estruturação de rituais ágeis, governança de backlog e formação técnica de squads com foco em
+              previsibilidade de entrega e impacto mensurável ao negócio.
+            </p>
+          </article>
+
+          <article class="impact-card motion-item" style="--stagger: 5">
+            <div class="impact-head">
+              <span class="impact-tag">Inovação &amp; Autonomia</span>
+              <span class="impact-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Da Ideia ao Produto em Produção</h3>
+            <p>
+              Capacidade comprovada de conceber, arquitetar e lançar iniciativas completas do zero — combinando visão
+              estratégica, rigor técnico e acabamento executivo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 06 — FUTURO (PROJEÇÃO DE FUTURO)               ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-future" id="slide-6" data-index="5" data-slug="futuro" data-title="Futuro"
+      role="group" aria-roledescription="slide" aria-label="Slide 6 de 6: Futuro" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="future-header">
+          <div class="slide-eyebrow motion-item" style="--stagger: 0">
+            <span class="eyebrow-num">06</span>
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span class="eyebrow-label">Futuro</span>
+          </div>
+
+          <h2 class="slide-headline motion-item" style="--stagger: 1">
+            O que projeto para os<br>
+            <span class="text-gradient-blue">próximos capítulos</span>.
+          </h2>
+        </div>
+
+        <div class="horizons-grid">
+          <article class="horizon-card motion-item" style="--stagger: 2">
+            <div class="horizon-step">
+              <span class="horizon-code">H1</span>
+              <span class="horizon-label">Próximo Ciclo</span>
+            </div>
+            <h3>Ampliação de Escopo Executivo</h3>
+            <p>
+              Expandir impacto na liderança de engenharia e estratégia tecnológica, elevando maturidade arquitetural,
+              eficiência de times e resultados diretos de negócio.
+            </p>
+          </article>
+
+          <article class="horizon-card motion-item" style="--stagger: 3">
+            <div class="horizon-step">
+              <span class="horizon-code">H2</span>
+              <span class="horizon-label">Médio Prazo</span>
+            </div>
+            <h3>Engenharia Potencializada por IA</h3>
+            <p>
+              Liderar a adoção responsável e escalável de Inteligência Artificial no ciclo de software e na criação de
+              experiências digitais mais inteligentes e resilientes.
+            </p>
+          </article>
+
+          <article class="horizon-card is-vision motion-item" style="--stagger: 4">
+            <div class="horizon-step">
+              <span class="horizon-code">H3</span>
+              <span class="horizon-label">Visão de Legado</span>
+            </div>
+            <h3>Formar Líderes &amp; Construir Referência</h3>
+            <p>
+              Multiplicar cultura técnica de excelência, formar a próxima geração de líderes em tecnologia e consolidar
+              produtos e narrativas digitais que deixem marca duradoura.
+            </p>
+          </article>
+        </div>
+
+        <footer class="future-closing motion-item" style="--stagger: 5">
+          <div class="closing-signature">
+            <span class="closing-monogram" aria-hidden="true">
+              <span>J</span><span class="closing-dot"></span><span>C</span>
+            </span>
+            <div class="closing-text">
+              <strong>João Claudio Botelho Rosa</strong>
+              <span>Obrigado por acompanhar esta apresentação.</span>
+            </div>
+          </div>
+
+          <div class="closing-actions">
+            <a href="https://www.linkedin.com/in/jcbotelho/" target="_blank" rel="noopener noreferrer"
+              class="closing-btn closing-btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="../curriculo.html" class="closing-btn">
+              <span>Currículo Detalhado</span>
+            </a>
+            <button type="button" class="closing-btn" id="restartDeckBtn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <polyline points="1 4 1 10 7 10" />
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+              </svg>
+              <span>Voltar à Capa</span>
+            </button>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       CONTROLES DE NAVEGAÇÃO (DOCK INFERIOR + BARRA DE PROGRESSO)
+       ========================================================= -->
+  <nav class="deck-dock" aria-label="Navegação entre slides">
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-rail-fill" id="progressBar"></div>
+    </div>
+
+    <div class="dock-inner">
+      <!-- Índice interativo dos 6 capítulos -->
+      <ol class="chapter-stepper" id="chapterStepper">
+        <li>
+          <button type="button" class="chapter-btn is-active" data-goto="0" aria-current="step">
+            <span class="chapter-num">01</span>
+            <span class="chapter-title">Capa</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chapter-btn" data-goto="1">
+            <span class="chapter-num">02</span>
+            <span class="chapter-title">Quem sou eu</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chapter-btn" data-goto="2">
+            <span class="chapter-num">03</span>
+            <span class="chapter-title">História</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chapter-btn" data-goto="3">
+            <span class="chapter-num">04</span>
+            <span class="chapter-title">Envolvimentos</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chapter-btn" data-goto="4">
+            <span class="chapter-num">05</span>
+            <span class="chapter-title">Resultados</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chapter-btn" data-goto="5">
+            <span class="chapter-num">06</span>
+            <span class="chapter-title">Futuro</span>
+          </button>
+        </li>
+      </ol>
+
+      <!-- Setas Anterior / Próximo -->
+      <div class="dock-arrows">
+        <button type="button" class="arrow-btn" id="prevSlideBtn" aria-label="Slide anterior (seta esquerda)" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+        </button>
+
+        <span class="mobile-counter" id="mobileCounter" aria-hidden="true">01 / 06</span>
+
+        <button type="button" class="arrow-btn" id="nextSlideBtn" aria-label="Próximo slide (seta direita)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       MODAL DE VISÃO GERAL DOS SLIDES (ATALHO: O ou G)
+       ========================================================= -->
+  <div class="overview-modal" id="overviewModal" role="dialog" aria-modal="true" aria-labelledby="overviewTitle"
+    hidden>
+    <div class="overview-backdrop" id="overviewBackdrop"></div>
+    <div class="overview-panel">
+      <div class="overview-header">
+        <div>
+          <span class="overview-eyebrow">Estrutura da Apresentação</span>
+          <h2 id="overviewTitle">Selecionar Slide</h2>
+        </div>
+        <button type="button" class="overview-close-btn" id="overviewCloseBtn" aria-label="Fechar visão geral">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="overview-grid" id="overviewGrid">
+        <button type="button" class="overview-card" data-overview-goto="0">
+          <span class="ov-num">01</span>
+          <strong>Capa</strong>
+          <span>Monograma J • C &amp; abertura</span>
+        </button>
+        <button type="button" class="overview-card" data-overview-goto="1">
+          <span class="ov-num">02</span>
+          <strong>Quem sou eu</strong>
+          <span>Perfil executivo &amp; pilares</span>
+        </button>
+        <button type="button" class="overview-card" data-overview-goto="2">
+          <span class="ov-num">03</span>
+          <strong>História</strong>
+          <span>Linha do tempo 2010 — Atual</span>
+        </button>
+        <button type="button" class="overview-card" data-overview-goto="3">
+          <span class="ov-num">04</span>
+          <strong>Envolvimentos</strong>
+          <span>Squads, Cloud, IA &amp; produtos</span>
+        </button>
+        <button type="button" class="overview-card" data-overview-goto="4">
+          <span class="ov-num">05</span>
+          <strong>Resultados</strong>
+          <span>Indicadores &amp; entregas de impacto</span>
+        </button>
+        <button type="button" class="overview-card" data-overview-goto="5">
+          <span class="ov-num">06</span>
+          <strong>Futuro</strong>
+          <span>Horizontes &amp; projeção de legado</span>
+        </button>
+      </div>
+
+      <div class="overview-footer">
+        <span>Atalhos: <kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>1</kbd>–<kbd>6</kbd> ir direto · <kbd>F</kbd> tela
+          cheia · <kbd>Esc</kbd> fechar</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="deck.js"></script>
+</body>
+
+</html>

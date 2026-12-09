@@ -1,3 +1,9 @@
+---
+name: test-runner
+description: >-
+  Use to preview jcbotelho.com locally, run image asset compression, and publish to S3 + CloudFront.
+---
+
 # Test Runner & Execução de Ambiente — JC Botelho
 
 ---
@@ -6,8 +12,8 @@
 
 Para testar as páginas localmente sem bloqueios de CORS em assets:
 ```bash
-python3 -m http.server 8080
-# Acesse http://localhost:8080 no navegador
+python3 -m http.server 8888
+# Acesse http://localhost:8888 no navegador
 ```
 
 ---

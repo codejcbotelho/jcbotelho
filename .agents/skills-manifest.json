@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "source": {
+    "local_path": "../skills",
+    "remote_url": ""
+  },
+  "skills": [
+    "aws-solutions-architect",
+    "cx-ui-ux",
+    "cyber-security-appsec",
+    "qa-engineer",
+    "seo-and-ai-search",
+    "skills-sync",
+    "ui-motion-and-visual-styles"
+  ],
+  "local_only": [
+    "session-init-checklist",
+    "test-runner"
+  ],
+  "lock": {
+    "aws-solutions-architect": {
+      "sha256": "5d962dbbe9e001ad296216035ad29a1ea05759053811c984677902e72eec86b5",
+      "synced_at": "2026-12-07T17:58:10Z"
+    },
+    "cx-ui-ux": {
+      "sha256": "1bc84085f1950a60ec800a0e62f12e5d81f535ca7d7abc549aace49c98b6c36d",
+      "synced_at": "2026-12-08T21:23:50Z"
+    },
+    "cyber-security-appsec": {
+      "sha256": "a7d4948a2ba323ca6a55547f5b47346e8b5e9bb63110e62b46b89e194acf87d3",
+      "synced_at": "2026-12-07T14:29:26Z"
+    },
+    "qa-engineer": {
+      "sha256": "f90bea4f925588766cc9d23f26ff2c407d4576b88c4f08d52eba84e96d57bfb3",
+      "synced_at": "2026-12-07T17:58:10Z"
+    },
+    "seo-and-ai-search": {
+      "sha256": "9b7385b6021846a3715aaec192365b6a7753a8d1a8203a232f822b7473a109b1",
+      "synced_at": "2026-12-07T17:58:10Z"
+    },
+    "skills-sync": {
+      "sha256": "5e88fcb9d4c19e9a61a1a9e670e7d5a5be4546a6b1075ed9194577dba109bf6a",
+      "synced_at": "2026-12-09T23:16:08Z"
+    },
+    "ui-motion-and-visual-styles": {
+      "sha256": "aaa2e5aaf5bf6eb6e7b73b9a8fd4802a903faa02f088ef73a33860072cb708af",
+      "synced_at": "2026-12-08T21:23:50Z"
+    }
+  }
+}

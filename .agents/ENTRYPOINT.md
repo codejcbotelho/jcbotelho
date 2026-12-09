@@ -49,21 +49,29 @@ flowchart LR
 Navegue diretamente pelos módulos especializados:
 
 ### 📐 Especificações Técnicas Vivas (`.agents/specs/`)
-- [`core-architecture.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho/.agents/specs/core-architecture.md): Topologia CloudFront + S3, catálogo de páginas estáticas e esteira de publicação.
+- [`core-architecture.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/specs/core-architecture.md): Topologia CloudFront + S3, catálogo de páginas estáticas e esteira de publicação.
 
 ### ⚖️ Regras de Engenharia & Diretrizes (`.agents/rules/`)
-- [`ui-and-tokens.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho/.agents/rules/ui-and-tokens.md): Tokens do Design System "Executive & Sharp", tipografia, variáveis CSS e padrões de botões/cards.
-- [`seo-and-performance.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho/.agents/rules/seo-and-performance.md): Diretrizes de metatags, cache estático, sitemap e compressão de mídia.
-- [`code-quality-and-gates.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho/.agents/rules/code-quality-and-gates.md): Checklist de entrega, validação de links e garantia de integridade visual.
+- [`ui-and-tokens.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/rules/ui-and-tokens.md): Tokens do Design System "Executive & Sharp", tipografia, variáveis CSS e padrões de botões/cards.
+- [`seo-and-performance.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/rules/seo-and-performance.md): Diretrizes de metatags, cache estático, sitemap e compressão de mídia.
+- [`code-quality-and-gates.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/rules/code-quality-and-gates.md): Checklist de entrega, validação de links e garantia de integridade visual.
 
 ### 🛠️ Skills & Ferramental Prático (`.agents/skills/`)
-- [`session-init-checklist.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho/.agents/skills/session-init-checklist.md): Roteiro sequencial de 5 minutos para iniciar qualquer tarefa no portfólio.
-- [`test-runner.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho/.agents/skills/test-runner.md): Comandos para pré-visualização local e deploy seguro.
+> 🔄 **Repositório Central de Skills:** As skills compartilhadas abaixo são sincronizadas bidirecionalmente com [`../skills`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/skills) via [`.agents/skills-manifest.json`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills-manifest.json). Ao evoluir qualquer skill compartilhada, execute `../skills/bin/skills-sync sync --all --commit` (ou faça commit para acionar o git hook automático).
+
+- [`skills-sync/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/skills-sync/SKILL.md): Governança e sincronização bidirecional de skills compartilhadas com o repositório central `../skills`.
+- [`aws-solutions-architect/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/aws-solutions-architect/SKILL.md): Arquitetura AWS frugal para sites estáticos em S3 OAC + CloudFront e FinOps.
+- [`cx-ui-ux/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/cx-ui-ux/SKILL.md): Design tokens, acessibilidade WCAG 2.1 AA, responsividade e foco de teclado.
+- [`seo-and-ai-search/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/seo-and-ai-search/SKILL.md): Core Web Vitals, Schema.org JSON-LD, OpenGraph, canonical e GEO para IAs.
+- [`cyber-security-appsec/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/cyber-security-appsec/SKILL.md): Cabeçalhos HTTP de segurança (CSP/HSTS/XFO) e proteção XSS.
+- [`qa-engineer/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/qa-engineer/SKILL.md): Validação de critérios de aceite, links, responsividade e sign-off.
+- [`session-init-checklist/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/session-init-checklist/SKILL.md) *(local)*: Roteiro sequencial de 5 minutos para iniciar qualquer tarefa no portfólio.
+- [`test-runner/SKILL.md`](file:///Users/joaoclaudiobotelhorosa/Desktop/Projects/jcbotelho.com/.agents/skills/test-runner/SKILL.md) *(local)*: Comandos para pré-visualização local e deploy seguro.
 
 ---
 
 ## ⚡ Comandos Rápidos de Ambiente
-- Testar localmente: `python3 -m http.server 8080` (abre em `http://localhost:8080`)
+- Testar localmente: `python3 -m http.server 8888` (abre em `http://localhost:8888`)
 - Otimizar imagens: `python3 compress_assets.py --in-place`
 - Deploy seguro em produção: `./publish.sh`
 
