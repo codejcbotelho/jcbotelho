@@ -41,3 +41,10 @@ Como este projeto pode ser aberto tanto no **macOS** quanto no **Windows** (em p
 3. **Separação Estrita (Zero Vazamento):**
    - **Nunca** grave caminhos absolutos (`/Users/...`, `C:\Users\...`), IDs de CloudFront, buckets S3, senhas de teste, nomes de tabelas ou domínios específicos deste projeto dentro de uma skill compartilhada.
    - Regras e detalhes exclusivos deste projeto permanecem em `.agents/rules/`, `.agents/specs/` e skills em `local_only`.
+
+4. **Commit & Push Obrigatórios ao Concluir Alterações no Projeto (macOS ↔ Windows):**
+   - Ao finalizar qualquer implementação, correção ou atualização válida neste projeto (após lint, build e testes locais 100% verdes):
+     1. Revise `git status --short` e `git diff --stat` para garantir que nenhum arquivo sensível (`.env`, segredos, chaves privadas ou artefatos temporários) seja incluído.
+     2. Faça **`git add`** das alterações realizadas, **`git commit`** com mensagem clara no padrão Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `test:`) e **`git push`** para o repositório remoto do projeto (`origin` na branch atual).
+     3. Se alguma skill compartilhada foi evoluída, execute também `sync --all --remote` para commitar e fazer `git push` no repositório central `skills`.
+     4. *(Se o projeto ainda não tiver um remote configurado ou não for Git, informe o usuário; nunca use `git push --force` em `main`/`master` nem dispare deploy de produção sem autorização expressa.)*

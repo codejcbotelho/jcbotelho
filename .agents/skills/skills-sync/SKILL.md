@@ -95,12 +95,16 @@ Sempre que, durante uma tarefa em qualquer projeto, você aprimorar uma skill li
    ../skills/bin/skills-sync diff --project .
    ../skills/bin/skills-sync doctor --project .
    ```
-3. **Promova para o central e propague:**
+3. **Promova para o central e propague (com Commit & Push):**
    ```bash
-   ../skills/bin/skills-sync sync --all --commit
+   ../skills/bin/skills-sync sync --all --remote
+   # Opcional: commitar e fazer push apenas dos arquivos gerenciados de skills/instruções nos projetos:
+   ../skills/bin/skills-sync commit-projects --all
    ```
-   *(Obs.: os Git Hooks `post-commit` e `post-merge` também sincronizam automaticamente ao fazer commit/merge em skills compartilhadas, sem nunca sobrescrever conflitos silenciosamente.)*
-4. **Resolução de Conflitos:** Se uma skill foi editada tanto no projeto quanto no repositório central desde o último sync, o `skills-sync` reportará estado `CONFLICT` e exibirá o diff. Faça o merge manual preservando ambas as evoluções e confirme com `skills-sync push --project . --force --commit` (ou `--prefer-central` / `--prefer-local` quando intencional).
+   *(Obs.: o Git Hook `post-commit` nos projetos também promove e faz `git push` automático no central ao commitar mudanças em `.agents/skills/`, sem nunca sobrescrever conflitos silenciosamente.)*
+4. **Commit & Push Obrigatórios no Repositório do Projeto:**
+   - Ao concluir qualquer alteração válida em um projeto (após lint, build e testes locais verdes, sem incluir `.env` ou segredos), **sempre** faça `git commit` (Conventional Commits) das alterações realizadas e `git push` para o repositório remoto do projeto (`origin`), garantindo que todas as máquinas (macOS e Windows) tenham sempre o código e as skills sincronizados.
+5. **Resolução de Conflitos:** Se uma skill foi editada tanto no projeto quanto no repositório central desde o último sync, o `skills-sync` reportará estado `CONFLICT` e exibirá o diff. Faça o merge manual preservando ambas as evoluções e confirme com `skills-sync push --project . --force --commit --git-push` (ou `--prefer-central` / `--prefer-local` quando intencional).
 
 ---
 

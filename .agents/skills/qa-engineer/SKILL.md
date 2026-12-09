@@ -104,3 +104,4 @@ Corrigir antes de revalidar e liberar a entrega.
 - [ ] Casos de borda, permissões (401/403) e preservação de dados (Zero Data Loss) validados.
 - [ ] Builds e typechecks de todas as camadas afetadas concluídos com código `0`.
 - [ ] Invariantes específicas do projeto (`.agents/ENTRYPOINT.md`) integralmente cumpridas.
+- [ ] Alterações validadas commitadas (`git commit` em Conventional Commits, zero `.env`/segredos) e enviadas com `git push` para o repositório remoto do projeto.
