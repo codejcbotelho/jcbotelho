@@ -37,7 +37,7 @@
 
   <!-- =========================================================
        STAGE CONTÍNUO — GRAINY GRADIENT + FIO CONDUTOR PARALLAX
-       Permanece persistente entre todos os 8 slides para gerar
+       Permanece persistente entre todos os 9 slides para gerar
        continuidade orgânica e profundidade cinematográfica.
        ========================================================= -->
   <div class="ambient-stage" id="ambientStage" aria-hidden="true">
@@ -52,19 +52,19 @@
     <!-- Camada 2: Malha Arquitetônica Sutil (parallax suave) -->
     <div class="grid-parallax"></div>
 
-    <!-- Camada 3: Fio Condutor Contínuo (canvas panorâmico 800% conectando os 8 slides) -->
+    <!-- Camada 3: Fio Condutor Contínuo (canvas panorâmico 900% conectando os 9 slides) -->
     <div class="continuity-track">
-      <svg class="continuity-svg" viewBox="0 0 8000 1000" preserveAspectRatio="none" focusable="false">
+      <svg class="continuity-svg" viewBox="0 0 9000 1000" preserveAspectRatio="none" focusable="false">
         <defs>
           <linearGradient id="ribbonMain" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.08" />
-            <stop offset="14%" stop-color="#60A5FA" stop-opacity="0.32" />
-            <stop offset="28%" stop-color="#2563EB" stop-opacity="0.28" />
-            <stop offset="44%" stop-color="#38BDF8" stop-opacity="0.34" />
-            <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.28" />
-            <stop offset="76%" stop-color="#60A5FA" stop-opacity="0.36" />
-            <stop offset="90%" stop-color="#93C5FD" stop-opacity="0.30" />
-            <stop offset="100%" stop-color="#EC7000" stop-opacity="0.42" />
+            <stop offset="12%" stop-color="#60A5FA" stop-opacity="0.32" />
+            <stop offset="25%" stop-color="#2563EB" stop-opacity="0.28" />
+            <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.34" />
+            <stop offset="56%" stop-color="#1D4ED8" stop-opacity="0.28" />
+            <stop offset="72%" stop-color="#60A5FA" stop-opacity="0.36" />
+            <stop offset="88%" stop-color="#93C5FD" stop-opacity="0.30" />
+            <stop offset="100%" stop-color="#EC7000" stop-opacity="0.44" />
           </linearGradient>
           <linearGradient id="ribbonSoft" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.05" />
@@ -75,18 +75,18 @@
           </linearGradient>
         </defs>
 
-        <!-- Linha de fluxo principal conectando Slide 1 -> Slide 8 -->
+        <!-- Linha de fluxo principal conectando Slide 1 -> Slide 9 -->
         <path
-          d="M -100,500 C 360,500 620,490 920,435 C 1280,370 1560,640 2020,605 C 2480,570 2780,360 3280,410 C 3780,460 4060,660 4560,580 C 5060,500 5360,310 5880,375 C 6380,438 6720,620 7220,520 C 7580,448 7820,485 8100,455"
+          d="M -100,500 C 360,500 620,490 960,435 C 1340,375 1640,630 2120,595 C 2600,560 2940,360 3480,415 C 4020,470 4340,655 4880,575 C 5420,495 5740,320 6300,385 C 6860,450 7220,615 7760,515 C 8240,425 8640,490 9100,455"
           fill="none" stroke="url(#ribbonMain)" stroke-width="1.6" />
 
         <!-- Linha secundária de eco / profundidade -->
         <path
-          d="M -100,540 C 420,560 760,475 1180,520 C 1640,568 1980,685 2480,575 C 2980,465 3340,450 3860,545 C 4380,640 4780,445 5320,470 C 5860,495 6280,595 6840,495 C 7340,405 7720,530 8100,500"
+          d="M -100,540 C 440,560 800,475 1240,520 C 1740,570 2120,680 2660,570 C 3200,460 3600,450 4160,545 C 4720,640 5160,445 5740,470 C 6320,495 6780,595 7380,495 C 7940,400 8480,530 9100,500"
           fill="none" stroke="url(#ribbonSoft)" stroke-width="1.1" stroke-dasharray="6 10" />
 
         <!-- Eixo horizontal de referência executiva -->
-        <line x1="0" y1="500" x2="8000" y2="500" stroke="rgba(147, 197, 253, 0.055)" stroke-width="1" />
+        <line x1="0" y1="500" x2="9000" y2="500" stroke="rgba(147, 197, 253, 0.055)" stroke-width="1" />
       </svg>
     </div>
 
@@ -111,7 +111,7 @@
 
     <div class="deck-header-center" aria-hidden="true">
       <span class="hud-chapter-index" id="hudChapterIndex">01</span>
-      <span class="hud-chapter-sep" id="hudChapterSep">/ 08</span>
+      <span class="hud-chapter-sep" id="hudChapterSep">/ 09</span>
       <span class="hud-chapter-dash"></span>
       <span class="hud-chapter-name" id="hudChapterName">JC</span>
     </div>
@@ -154,7 +154,7 @@
   <div class="sr-only" id="slideAnnouncer" aria-live="polite" aria-atomic="true"></div>
 
   <!-- =========================================================
-       DECK PRINCIPAL — 8 SLIDES COM MOTION CHOREOGRAPHY
+       DECK PRINCIPAL — 9 SLIDES COM MOTION CHOREOGRAPHY
        ========================================================= -->
   <main class="deck-viewport" id="deck-main" role="region" aria-roledescription="apresentação de slides"
     aria-label="Apresentação Executiva — JC">
@@ -163,7 +163,7 @@
          ║ SLIDE 01 — CAPA (APENAS ESFERA PULSANTE COM JC)      ║
          ╚══════════════════════════════════════════════════════╝ -->
     <section class="slide slide-cover is-active" id="slide-1" data-index="0" data-code="01" data-slug="capa"
-      data-title="JC" role="group" aria-roledescription="slide" aria-label="Slide 1 de 8: JC">
+      data-title="JC" role="group" aria-roledescription="slide" aria-label="Slide 1 de 9: JC">
       <div class="slide-inner cover-inner">
         <h1 class="sr-only">JC — Apresentação Executiva</h1>
         <button type="button" class="cover-orb-trigger motion-item" id="startDeckBtn" style="--stagger: 0"
@@ -180,36 +180,282 @@
     </section>
 
     <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 02 — TRAJETÓRIA (SEM CONTEÚDO AINDA)           ║
+         ║ SLIDE 02 — QUEM SOU EU                               ║
          ╚══════════════════════════════════════════════════════╝ -->
     <section class="slide slide-canvas slide-chapter" id="slide-2" data-index="1" data-code="02"
-      data-slug="trajetoria" data-title="Trajetória" role="group" aria-roledescription="slide"
-      aria-label="Slide 2 de 8: Trajetória" aria-hidden="true">
+      data-slug="quem-sou-eu" data-title="Quem sou eu" role="group" aria-roledescription="slide"
+      aria-label="Slide 2 de 9: Quem sou eu" aria-hidden="true">
       <div class="slide-inner canvas-inner">
         <header class="canvas-header">
           <div class="slide-eyebrow motion-item" style="--stagger: 0">
             <span class="eyebrow-num">02</span>
             <span class="eyebrow-rule" aria-hidden="true"></span>
           </div>
-          <h2 class="canvas-headline motion-item" style="--stagger: 1">Trajetória</h2>
+          <h2 class="canvas-headline motion-item" style="--stagger: 1">Quem sou eu</h2>
         </header>
 
         <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
+          <div class="about-layout">
+            <!-- Coluna esquerda: Retrato & Identificação -->
+            <aside class="about-portrait-card motion-item" style="--stagger: 2">
+              <div class="about-photo-frame">
+                <img src="../assets/images/jc-botelho.jpeg"
+                  alt="Foto de João Claudio Botelho Rosa (JC Botelho)" width="393" height="389">
+                <span class="photo-corner-accent" aria-hidden="true"></span>
+              </div>
+              <div class="about-portrait-meta">
+                <div class="about-identity">
+                  <h3 class="about-name">João Claudio Botelho Rosa</h3>
+                  <p class="about-role">Coordenador de Sistemas · Itaú Unibanco</p>
+                </div>
+                <div class="about-essence">
+                  <span class="essence-kicker">Essência</span>
+                  <p class="about-quote">
+                    Me considero uma pessoa <strong>genuína</strong> e com uma <strong>“criatividade peculiar”</strong>.
+                  </p>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Coluna direita: Dados pessoais, Formação e Hobbies -->
+            <div class="about-facts-stack">
+              <div class="about-quick-row">
+                <!-- Idade (placeholder editável) -->
+                <article class="exec-card about-fact-card motion-item" style="--stagger: 3">
+                  <div class="card-kicker-row">
+                    <span class="card-svg-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="square">
+                        <rect x="3" y="4" width="18" height="18" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                      </svg>
+                    </span>
+                    <span class="card-kicker">Idade</span>
+                    <span class="placeholder-tag">Definir</span>
+                  </div>
+                  <!-- TODO: substituir XX pela idade atual -->
+                  <p class="about-fact-value is-placeholder-value">XX anos</p>
+                  <p class="about-fact-sub">Mais de uma década em engenharia &amp; tecnologia</p>
+                </article>
+
+                <!-- Onde moro -->
+                <article class="exec-card about-fact-card motion-item" style="--stagger: 4">
+                  <div class="card-kicker-row">
+                    <span class="card-svg-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="square">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <span class="card-kicker">Onde moro</span>
+                  </div>
+                  <p class="about-fact-value">São Paulo, SP</p>
+                  <p class="about-fact-sub">Região Metropolitana · Brasil</p>
+                </article>
+              </div>
+
+              <!-- Formação Acadêmica -->
+              <article class="exec-card about-education-card motion-item" style="--stagger: 5">
+                <div class="card-kicker-row">
+                  <span class="card-svg-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="square">
+                      <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                      <polyline points="6 9 6 16 12 19 18 16 18 9" />
+                      <line x1="22" y1="7" x2="22" y2="14" />
+                    </svg>
+                  </span>
+                  <span class="card-kicker">Formação Acadêmica</span>
+                </div>
+                <div class="education-pair">
+                  <div class="education-entry">
+                    <strong>MBA em Business Administration</strong>
+                    <span>FIAP · 2020 — 2021</span>
+                  </div>
+                  <div class="education-entry">
+                    <strong>Bacharelado em Sistemas de Informação</strong>
+                    <span>UNIP · 2010 — 2015</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Hobbies & Interesses -->
+              <article class="exec-card about-hobbies-card motion-item" style="--stagger: 6">
+                <div class="card-kicker-row">
+                  <span class="card-svg-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="square">
+                      <circle cx="12" cy="12" r="10" />
+                      <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                    </svg>
+                  </span>
+                  <span class="card-kicker">Hobbies &amp; Universo Criativo</span>
+                </div>
+                <ul class="hobbies-grid">
+                  <li class="hobby-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" aria-hidden="true">
+                      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                    </svg>
+                    <span><strong>Escrita &amp; Literatura</strong> · Contos e revistas autorais</span>
+                  </li>
+                  <li class="hobby-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" aria-hidden="true">
+                      <rect x="2" y="2" width="20" height="20" />
+                      <line x1="7" y1="2" x2="7" y2="22" />
+                      <line x1="17" y1="2" x2="17" y2="22" />
+                      <line x1="2" y1="12" x2="22" y2="12" />
+                    </svg>
+                    <span><strong>Cinema &amp; Roteiro</strong> · Produção audiovisual &amp; HQs</span>
+                  </li>
+                  <li class="hobby-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" aria-hidden="true">
+                      <rect x="2" y="6" width="20" height="12" />
+                      <line x1="6" y1="12" x2="10" y2="12" />
+                      <line x1="8" y1="10" x2="8" y2="14" />
+                      <line x1="15" y1="11" x2="15.01" y2="11" />
+                      <line x1="18" y1="13" x2="18.01" y2="13" />
+                    </svg>
+                    <span><strong>Games &amp; Projetos Indie</strong> · Criação de jogos 3D &amp; apps</span>
+                  </li>
+                  <li class="hobby-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" aria-hidden="true">
+                      <polyline points="16 18 22 12 16 6" />
+                      <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                    <span><strong>Tecnologia &amp; IA</strong> · Experimentação e produtos digitais</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 2.1 — REDE + ITAÚ (SEM CONTEÚDO AINDA)         ║
+         ║ SLIDE 03 — TRAJETÓRIA                                ║
          ╚══════════════════════════════════════════════════════╝ -->
-    <section class="slide slide-canvas slide-subchapter" id="slide-3" data-index="2" data-code="2.1"
-      data-slug="rede-itau" data-title="Rede + Itaú" data-parent="Trajetória" role="group" aria-roledescription="slide"
-      aria-label="Slide 3 de 8: 2.1 Rede + Itaú" aria-hidden="true">
+    <section class="slide slide-canvas slide-chapter" id="slide-3" data-index="2" data-code="03"
+      data-slug="trajetoria" data-title="Trajetória" role="group" aria-roledescription="slide"
+      aria-label="Slide 3 de 9: Trajetória" aria-hidden="true">
       <div class="slide-inner canvas-inner">
         <header class="canvas-header">
           <div class="slide-eyebrow motion-item" style="--stagger: 0">
-            <span class="eyebrow-num">2.1</span>
+            <span class="eyebrow-num">03</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="canvas-headline motion-item" style="--stagger: 1">Trajetória</h2>
+        </header>
+
+        <div class="slide-body" data-slot="content">
+          <div class="career-timeline-wrap">
+            <!-- Eixo horizontal iluminado conectando as 3 fases -->
+            <div class="timeline-rail" aria-hidden="true"></div>
+
+            <ol class="career-timeline">
+              <!-- Fase 01: Escolas de Informática -->
+              <li class="timeline-stage motion-item" style="--stagger: 2">
+                <div class="stage-node-row">
+                  <span class="stage-node" aria-hidden="true"></span>
+                  <span class="stage-period">2010 — 2015</span>
+                </div>
+                <div class="exec-card stage-card">
+                  <span class="stage-index">Fase 01</span>
+                  <h3 class="stage-title">Escolas de Informática</h3>
+                  <p class="stage-subtitle">Cursos Livres &amp; Capacitação Técnica</p>
+                  <p class="stage-desc">
+                    Primeiros passos unindo ensino de tecnologia e desenvolvimento web. Base sólida em didática,
+                    comunicação clara e formação de pessoas desde o início da carreira.
+                  </p>
+                  <div class="stage-tags">
+                    <span>Instrutor de Informática</span>
+                    <span>Cursos Livres</span>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Fase 02: Agências de Publicidade -->
+              <li class="timeline-stage motion-item" style="--stagger: 3">
+                <div class="stage-node-row">
+                  <span class="stage-node" aria-hidden="true"></span>
+                  <span class="stage-period">2015 — 2018</span>
+                </div>
+                <div class="exec-card stage-card">
+                  <span class="stage-index">Fase 02</span>
+                  <h3 class="stage-title">Agências de Publicidade</h3>
+                  <p class="stage-subtitle">Projetos Digitais &amp; Full Stack</p>
+                  <p class="stage-desc">
+                    Ambiente dinâmico de alta cadência, entregas sob medida e contato direto com cliente —
+                    desenvolvendo repertório técnico completo do front-end ao back-end e nuvem.
+                  </p>
+                  <div class="stage-tags">
+                    <span>Full Stack</span>
+                    <span>Ritmo &amp; Negócio</span>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Fase 03: Itaú + Rede (Evolução Completa) -->
+              <li class="timeline-stage is-featured motion-item" style="--stagger: 4">
+                <div class="stage-node-row">
+                  <span class="stage-node is-accent" aria-hidden="true"></span>
+                  <span class="stage-period is-accent">2018 — Atual</span>
+                </div>
+                <div class="exec-card stage-card is-featured">
+                  <span class="stage-index is-accent">Fase 03 · Ciclo Atual</span>
+                  <h3 class="stage-title">Itaú + Rede</h3>
+                  <p class="stage-subtitle">Escala Bancária, Segurança &amp; Liderança</p>
+
+                  <!-- Trilha explícita de progressão de carreira -->
+                  <div class="career-ladder-track" aria-label="Progressão de cargos: Júnior, Pleno, Sênior e Coordenador">
+                    <span class="ladder-step">Júnior</span>
+                    <svg class="ladder-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                    <span class="ladder-step">Pleno</span>
+                    <svg class="ladder-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                    <span class="ladder-step">Sênior</span>
+                    <svg class="ladder-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                    <span class="ladder-step is-current">Coordenador</span>
+                  </div>
+
+                  <p class="stage-desc">
+                    Construção interna de ponta a ponta: evolução acelerada da engenharia hands-on à coordenação de
+                    squads em sistemas críticos de pagamentos, IAM e jornadas PJ.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 3.1 — REDE + ITAÚ                              ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-canvas slide-subchapter" id="slide-4" data-index="3" data-code="3.1"
+      data-slug="rede-itau" data-title="Rede + Itaú" data-parent="Trajetória" role="group"
+      aria-roledescription="slide" aria-label="Slide 4 de 9: 3.1 Rede + Itaú" aria-hidden="true">
+      <div class="slide-inner canvas-inner">
+        <header class="canvas-header">
+          <div class="slide-eyebrow motion-item" style="--stagger: 0">
+            <span class="eyebrow-num">3.1</span>
             <span class="eyebrow-dot" aria-hidden="true"></span>
             <span class="eyebrow-label">Trajetória</span>
           </div>
@@ -217,21 +463,135 @@
         </header>
 
         <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
+          <div class="ecosystem-arena">
+            <!-- Lado Esquerdo: REDE -->
+            <section class="exec-card brand-pillar pillar-rede motion-item" style="--stagger: 2"
+              aria-label="Produtos liderados na Rede">
+              <header class="brand-pillar-header">
+                <div class="brand-logo-box brand-logo-rede">
+                  <img src="assets/logo-rede.png" alt="Logo Rede" width="424" height="140">
+                </div>
+                <div class="brand-pillar-meta">
+                  <span class="brand-period">2018 — 2024</span>
+                  <span class="brand-scope">Adquirência &amp; Plataformas</span>
+                </div>
+              </header>
+
+              <div class="pillar-list-header">
+                <span>Produtos &amp; Frentes à Frente</span>
+                <span class="placeholder-tag">Lista a preencher</span>
+              </div>
+
+              <!-- TODO: substituir pelos produtos específicos da Rede -->
+              <ul class="product-slot-list">
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">01</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Rede 01</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">02</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Rede 02</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">03</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Rede 03</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">04</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Rede 04</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Conector Central (+) -->
+            <div class="ecosystem-bridge motion-item" style="--stagger: 3" aria-hidden="true">
+              <span class="bridge-line"></span>
+              <span class="bridge-plus">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+              <span class="bridge-line"></span>
+            </div>
+
+            <!-- Lado Direito: ITAÚ -->
+            <section class="exec-card brand-pillar pillar-itau motion-item" style="--stagger: 4"
+              aria-label="Produtos liderados no Itaú">
+              <header class="brand-pillar-header">
+                <div class="brand-logo-box brand-logo-itau">
+                  <img src="assets/logo-itau.png" alt="Logo Itaú" width="423" height="423">
+                </div>
+                <div class="brand-pillar-meta">
+                  <span class="brand-period">2024 — Atual</span>
+                  <span class="brand-scope">Ecossistema Bancário &amp; PJ</span>
+                </div>
+              </header>
+
+              <div class="pillar-list-header">
+                <span>Produtos &amp; Frentes à Frente</span>
+                <span class="placeholder-tag">Lista a preencher</span>
+              </div>
+
+              <!-- TODO: substituir pelos produtos específicos do Itaú -->
+              <ul class="product-slot-list">
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">01</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Itaú 01</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">02</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Itaú 02</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">03</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Itaú 03</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+                <li class="product-slot-item is-placeholder-slot">
+                  <span class="slot-num">04</span>
+                  <div class="slot-copy">
+                    <strong>Produto / Frente Itaú 04</strong>
+                    <span>Escopo principal, responsabilidade técnica e impacto no negócio</span>
+                  </div>
+                </li>
+              </ul>
+            </section>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 2.2 — REDE + ITAÚ (RESULTADOS)                 ║
+         ║ SLIDE 3.2 — REDE + ITAÚ (RESULTADOS)                 ║
          ╚══════════════════════════════════════════════════════╝ -->
-    <section class="slide slide-canvas slide-subchapter" id="slide-4" data-index="3" data-code="2.2"
+    <section class="slide slide-canvas slide-subchapter" id="slide-5" data-index="4" data-code="3.2"
       data-slug="rede-itau-resultados" data-title="Rede + Itaú (Resultados)" data-parent="Trajetória" role="group"
-      aria-roledescription="slide" aria-label="Slide 4 de 8: 2.2 Rede + Itaú (Resultados)" aria-hidden="true">
+      aria-roledescription="slide" aria-label="Slide 5 de 9: 3.2 Rede + Itaú (Resultados)" aria-hidden="true">
       <div class="slide-inner canvas-inner">
         <header class="canvas-header">
           <div class="slide-eyebrow motion-item" style="--stagger: 0">
-            <span class="eyebrow-num">2.2</span>
+            <span class="eyebrow-num">3.2</span>
             <span class="eyebrow-dot" aria-hidden="true"></span>
             <span class="eyebrow-label">Trajetória</span>
           </div>
@@ -241,21 +601,87 @@
         </header>
 
         <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
+          <!-- TODO: preencher os 5 grandes resultados com big numbers reais e impacto ao banco -->
+          <div class="results-bento-grid">
+            <article class="exec-card result-card result-span-2 motion-item" style="--stagger: 2">
+              <div class="result-card-top">
+                <span class="result-index">01</span>
+                <span class="origin-badge origin-rede">Rede</span>
+                <span class="placeholder-tag">A preencher</span>
+              </div>
+              <div class="result-big-number is-placeholder-value">+XX%</div>
+              <h3 class="result-title">Grande Resultado 01</h3>
+              <p class="result-impact">
+                <strong>Impacto ao banco:</strong> Descrever ganho de receita, eficiência, conversão ou escala alcançado.
+              </p>
+            </article>
+
+            <article class="exec-card result-card result-span-2 motion-item" style="--stagger: 3">
+              <div class="result-card-top">
+                <span class="result-index">02</span>
+                <span class="origin-badge origin-rede">Rede</span>
+                <span class="placeholder-tag">A preencher</span>
+              </div>
+              <div class="result-big-number is-placeholder-value">R$ XXM</div>
+              <h3 class="result-title">Grande Resultado 02</h3>
+              <p class="result-impact">
+                <strong>Impacto ao banco:</strong> Descrever economia, redução de risco ou valor financeiro gerado.
+              </p>
+            </article>
+
+            <article class="exec-card result-card result-span-2 motion-item" style="--stagger: 4">
+              <div class="result-card-top">
+                <span class="result-index">03</span>
+                <span class="origin-badge origin-rede">Rede</span>
+                <span class="placeholder-tag">A preencher</span>
+              </div>
+              <div class="result-big-number is-placeholder-value">-XX%</div>
+              <h3 class="result-title">Grande Resultado 03</h3>
+              <p class="result-impact">
+                <strong>Impacto ao banco:</strong> Descrever redução de incidentes, latência, custo operacional ou fricção.
+              </p>
+            </article>
+
+            <article class="exec-card result-card result-span-3 motion-item" style="--stagger: 5">
+              <div class="result-card-top">
+                <span class="result-index">04</span>
+                <span class="origin-badge origin-itau">Itaú</span>
+                <span class="placeholder-tag">A preencher</span>
+              </div>
+              <div class="result-big-number is-placeholder-value">XXM+</div>
+              <h3 class="result-title">Grande Resultado 04</h3>
+              <p class="result-impact">
+                <strong>Impacto ao banco:</strong> Descrever escala de clientes, volume transacional ou marco de integração.
+              </p>
+            </article>
+
+            <article class="exec-card result-card result-span-3 motion-item" style="--stagger: 6">
+              <div class="result-card-top">
+                <span class="result-index">05</span>
+                <span class="origin-badge origin-itau">Itaú</span>
+                <span class="placeholder-tag">A preencher</span>
+              </div>
+              <div class="result-big-number is-placeholder-value">99,X%</div>
+              <h3 class="result-title">Grande Resultado 05</h3>
+              <p class="result-impact">
+                <strong>Impacto ao banco:</strong> Descrever resiliência, disponibilidade ou entrega estratégica de alto impacto.
+              </p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 2.3 — SEGURANÇA (SEM CONTEÚDO AINDA)           ║
+         ║ SLIDE 3.3 — SEGURANÇA (IAM)                          ║
          ╚══════════════════════════════════════════════════════╝ -->
-    <section class="slide slide-canvas slide-subchapter" id="slide-5" data-index="4" data-code="2.3"
-      data-slug="seguranca" data-title="Segurança" data-parent="Trajetória" role="group" aria-roledescription="slide"
-      aria-label="Slide 5 de 8: 2.3 Segurança" aria-hidden="true">
+    <section class="slide slide-canvas slide-subchapter" id="slide-6" data-index="5" data-code="3.3"
+      data-slug="seguranca" data-title="Segurança" data-parent="Trajetória" role="group"
+      aria-roledescription="slide" aria-label="Slide 6 de 9: 3.3 Segurança" aria-hidden="true">
       <div class="slide-inner canvas-inner">
         <header class="canvas-header">
           <div class="slide-eyebrow motion-item" style="--stagger: 0">
-            <span class="eyebrow-num">2.3</span>
+            <span class="eyebrow-num">3.3</span>
             <span class="eyebrow-dot" aria-hidden="true"></span>
             <span class="eyebrow-label">Trajetória</span>
           </div>
@@ -263,69 +689,295 @@
         </header>
 
         <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
-        </div>
-      </div>
-    </section>
+          <div class="security-layout">
+            <!-- Painel Âncora: Quase 5 anos à frente de IAM -->
+            <article class="exec-card security-hero-card motion-item" style="--stagger: 2">
+              <div class="security-emblem" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="square">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <rect x="9" y="11" width="6" height="5" />
+                  <path d="M10 11V9a2 2 0 1 1 4 0v2" />
+                </svg>
+              </div>
+              <span class="security-kicker">Especialidade &amp; Profundidade · IAM</span>
+              <div class="security-big-stat">~5 anos</div>
+              <h3 class="security-hero-title">À frente de Identity &amp; Access Management</h3>
+              <p class="security-hero-desc">
+                Atuação profunda e contínua na espinha dorsal de identidade e acessos em ambiente financeiro crítico —
+                conectando arquitetura segura, conformidade regulatória e experiência fluida para o cliente.
+              </p>
+            </article>
 
-    <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 03 — GESTÃO, PESSOAS E INFLUÊNCIA              ║
-         ╚══════════════════════════════════════════════════════╝ -->
-    <section class="slide slide-canvas slide-chapter" id="slide-6" data-index="5" data-code="03"
-      data-slug="gestao-pessoas-influencia" data-title="Gestão, Pessoas e Influência" role="group"
-      aria-roledescription="slide" aria-label="Slide 6 de 8: Gestão, Pessoas e Influência" aria-hidden="true">
-      <div class="slide-inner canvas-inner">
-        <header class="canvas-header">
-          <div class="slide-eyebrow motion-item" style="--stagger: 0">
-            <span class="eyebrow-num">03</span>
-            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <!-- 4 Pilares de Profundidade em IAM -->
+            <div class="security-pillars-grid">
+              <article class="exec-card security-pillar-card motion-item" style="--stagger: 3">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4" />
+                  </svg>
+                </span>
+                <h4>Identidade &amp; Autenticação</h4>
+                <p>Domínio de fluxos críticos de autenticação, autorização, tokens, federação e gestão de credenciais em escala.</p>
+              </article>
+
+              <article class="exec-card security-pillar-card motion-item" style="--stagger: 4">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <polyline points="9 12 11 14 15 10" />
+                  </svg>
+                </span>
+                <h4>Segurança sem Fricção</h4>
+                <p>Equilíbrio entre controles robustos de prevenção a risco e jornadas digitais rápidas, fluidas e com alta conversão.</p>
+              </article>
+
+              <article class="exec-card security-pillar-card motion-item" style="--stagger: 5">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                  </svg>
+                </span>
+                <h4>Governança &amp; Risco</h4>
+                <p>Aderência a padrões de segurança corporativa, segregação de acessos, auditoria e resiliência operacional.</p>
+              </article>
+
+              <article class="exec-card security-pillar-card motion-item" style="--stagger: 6">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <circle cx="18" cy="5" r="3" />
+                    <circle cx="6" cy="12" r="3" />
+                    <circle cx="18" cy="19" r="3" />
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                  </svg>
+                </span>
+                <h4>Identidade como Elo Estratégico</h4>
+                <p>Conhecimento prático de como identidade e acessos viabilizam a integração real entre produtos da Rede e do Itaú.</p>
+              </article>
+            </div>
           </div>
-          <h2 class="canvas-headline motion-item" style="--stagger: 1">Gestão, Pessoas e Influência</h2>
-        </header>
-
-        <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
         </div>
       </div>
     </section>
 
     <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 04 — FUTURO (SEM CONTEÚDO AINDA)               ║
+         ║ SLIDE 04 — GESTÃO, PESSOAS E INFLUÊNCIA              ║
          ╚══════════════════════════════════════════════════════╝ -->
-    <section class="slide slide-canvas slide-chapter" id="slide-7" data-index="6" data-code="04" data-slug="futuro"
-      data-title="Futuro" role="group" aria-roledescription="slide" aria-label="Slide 7 de 8: Futuro"
-      aria-hidden="true">
+    <section class="slide slide-canvas slide-chapter" id="slide-7" data-index="6" data-code="04"
+      data-slug="gestao-pessoas-influencia" data-title="Gestão, Pessoas e Influência" role="group"
+      aria-roledescription="slide" aria-label="Slide 7 de 9: Gestão, Pessoas e Influência" aria-hidden="true">
       <div class="slide-inner canvas-inner">
         <header class="canvas-header">
           <div class="slide-eyebrow motion-item" style="--stagger: 0">
             <span class="eyebrow-num">04</span>
             <span class="eyebrow-rule" aria-hidden="true"></span>
           </div>
-          <h2 class="canvas-headline motion-item" style="--stagger: 1">Futuro</h2>
+          <h2 class="canvas-headline motion-item" style="--stagger: 1">Gestão, Pessoas e Influência</h2>
         </header>
 
         <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
+          <!-- TODO: preencher os big numbers reais de gestão, promoções e méritos -->
+          <div class="people-kpi-grid">
+            <article class="exec-card people-kpi-card motion-item" style="--stagger: 2">
+              <div class="card-kicker-row">
+                <span class="card-svg-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </span>
+                <span class="card-kicker">Pessoas sob Gestão</span>
+                <span class="placeholder-tag">Definir</span>
+              </div>
+              <div class="people-big-num is-placeholder-value">+XX</div>
+              <p class="people-kpi-desc">
+                Profissionais que passaram pela minha gestão direta ao longo da atuação em squads multidisciplinares.
+              </p>
+            </article>
+
+            <article class="exec-card people-kpi-card is-accent-card motion-item" style="--stagger: 3">
+              <div class="card-kicker-row">
+                <span class="card-svg-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                    <polyline points="17 6 23 6 23 12" />
+                  </svg>
+                </span>
+                <span class="card-kicker">Promoções</span>
+                <span class="placeholder-tag">Definir</span>
+              </div>
+              <div class="people-big-num is-placeholder-value">XX</div>
+              <p class="people-kpi-desc">
+                Evoluções de carreira construídas com PDI claro, acompanhamento próximo e exposição a desafios de impacto.
+              </p>
+            </article>
+
+            <article class="exec-card people-kpi-card motion-item" style="--stagger: 4">
+              <div class="card-kicker-row">
+                <span class="card-svg-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </span>
+                <span class="card-kicker">Méritos</span>
+                <span class="placeholder-tag">Definir</span>
+              </div>
+              <div class="people-big-num is-placeholder-value">XX</div>
+              <p class="people-kpi-desc">
+                Reconhecimentos por mérito conquistados pelo time, refletindo consistência, entrega e alta barra técnica.
+              </p>
+            </article>
+          </div>
+
+          <!-- Barra de Princípios de Liderança & Influência -->
+          <div class="people-principles-bar motion-item" style="--stagger: 5">
+            <div class="principle-item">
+              <span class="principle-num">01</span>
+              <div>
+                <strong>Desenvolvimento Intencional</strong>
+                <span>Feedback contínuo, planos de evolução claros e formação de novos líderes técnicos.</span>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="principle-num">02</span>
+              <div>
+                <strong>Autonomia com Responsabilidade</strong>
+                <span>Times empoderados com clareza de negócio, contexto estratégico e cultura de dono.</span>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="principle-num">03</span>
+              <div>
+                <strong>Influência Transversal</strong>
+                <span>Articulação fluida entre engenharia, produto, segurança e negócios para destravar valor.</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ╔══════════════════════════════════════════════════════╗
-         ║ SLIDE 05 — OBRIGADO (SEM CONTEÚDO AINDA)             ║
+         ║ SLIDE 05 — FUTURO                                    ║
          ╚══════════════════════════════════════════════════════╝ -->
-    <section class="slide slide-canvas slide-closing" id="slide-8" data-index="7" data-code="05" data-slug="obrigado"
-      data-title="Obrigado" role="group" aria-roledescription="slide" aria-label="Slide 8 de 8: Obrigado"
+    <section class="slide slide-canvas slide-chapter" id="slide-8" data-index="7" data-code="05" data-slug="futuro"
+      data-title="Futuro" role="group" aria-roledescription="slide" aria-label="Slide 8 de 9: Futuro"
+      aria-hidden="true">
+      <div class="slide-inner canvas-inner">
+        <header class="canvas-header">
+          <div class="slide-eyebrow motion-item" style="--stagger: 0">
+            <span class="eyebrow-num">05</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="canvas-headline motion-item" style="--stagger: 1">Futuro</h2>
+        </header>
+
+        <div class="slide-body" data-slot="content">
+          <div class="future-layout">
+            <!-- Grande Pergunta Norteadora -->
+            <div class="future-question-block motion-item" style="--stagger: 2">
+              <span class="future-kicker">A Pergunta Central</span>
+              <h3 class="future-question">
+                Por que eu me considero apto a assumir uma oportunidade de Gerência?
+              </h3>
+            </div>
+
+            <!-- Tese Executiva Principal -->
+            <blockquote class="exec-card future-thesis-card motion-item" style="--stagger: 3">
+              <p>
+                Minha profundidade nos negócios, produtos e tecnologia da <strong>Rede</strong>, somada à visão
+                estratégica do banco de construir <strong>Uma Só PJ</strong>, me posiciona para atuar como ponte real —
+                conectando esses dois universos e acelerando o futuro integrado do Itaú.
+              </p>
+            </blockquote>
+
+            <!-- 3 Pilares da Conexão: Rede + Uma Só PJ = Futuro -->
+            <div class="future-bridge-grid">
+              <article class="exec-card future-pillar motion-item" style="--stagger: 4">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <rect x="2" y="3" width="20" height="7" />
+                    <rect x="2" y="14" width="20" height="7" />
+                    <line x1="6" y1="6.5" x2="6.01" y2="6.5" />
+                    <line x1="6" y1="17.5" x2="6.01" y2="17.5" />
+                  </svg>
+                </span>
+                <h4>Profundidade na Rede</h4>
+                <p>Conhecimento vivido de ponta a ponta sobre plataformas, produtos, arquitetura e segurança (IAM) da adquirência.</p>
+              </article>
+
+              <article class="exec-card future-pillar is-accent-pillar motion-item" style="--stagger: 5">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <circle cx="12" cy="12" r="9" />
+                    <circle cx="12" cy="12" r="4" />
+                    <line x1="12" y1="1" x2="12" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="23" />
+                    <line x1="1" y1="12" x2="3" y2="12" />
+                    <line x1="21" y1="12" x2="23" y2="12" />
+                  </svg>
+                </span>
+                <h4>Agenda Uma Só PJ</h4>
+                <p>Visão clara da necessidade do banco em unificar jornadas, ofertas e experiência para o cliente PJ sem fronteiras internas.</p>
+              </article>
+
+              <article class="exec-card future-pillar motion-item" style="--stagger: 6">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="square">
+                    <circle cx="18" cy="18" r="3" />
+                    <circle cx="6" cy="6" r="3" />
+                    <path d="M6 21V9a9 9 0 0 0 9 9" />
+                  </svg>
+                </span>
+                <h4>Conexão &amp; Escala em Gestão</h4>
+                <p>Capacidade comprovada de desenvolver pessoas, influenciar stakeholders e transformar integração estratégica em entrega concreta.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ╔══════════════════════════════════════════════════════╗
+         ║ SLIDE 06 — OBRIGADO                                  ║
+         ╚══════════════════════════════════════════════════════╝ -->
+    <section class="slide slide-canvas slide-closing" id="slide-9" data-index="8" data-code="06" data-slug="obrigado"
+      data-title="Obrigado" role="group" aria-roledescription="slide" aria-label="Slide 9 de 9: Obrigado"
       aria-hidden="true">
       <div class="slide-inner canvas-inner closing-inner">
         <header class="canvas-header closing-header">
           <div class="slide-eyebrow motion-item" style="--stagger: 0">
-            <span class="eyebrow-num">05</span>
+            <span class="eyebrow-num">06</span>
           </div>
           <h2 class="canvas-headline closing-headline motion-item" style="--stagger: 1">Obrigado</h2>
         </header>
 
-        <div class="slide-body" data-slot="content">
-          <!-- Conteúdo a ser inserido -->
+        <div class="slide-body closing-body motion-item" style="--stagger: 2" data-slot="content">
+          <p class="closing-signature">João Claudio Botelho Rosa · JC</p>
+          <button type="button" class="closing-restart-btn" id="restartDeckBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <polyline points="1 4 1 10 7 10" />
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+            </svg>
+            <span>Voltar ao início</span>
+          </button>
         </div>
       </div>
     </section>
@@ -341,7 +993,7 @@
     </div>
 
     <div class="dock-inner">
-      <!-- Índice interativo hierárquico dos 8 slides -->
+      <!-- Índice interativo hierárquico dos 9 slides -->
       <ol class="chapter-stepper" id="chapterStepper">
         <li>
           <button type="button" class="chapter-btn is-active" data-goto="0" aria-current="step"
@@ -351,47 +1003,54 @@
           </button>
         </li>
         <li>
-          <button type="button" class="chapter-btn" data-goto="1" aria-label="02 — Trajetória" title="02 — Trajetória">
+          <button type="button" class="chapter-btn" data-goto="1" aria-label="02 — Quem sou eu"
+            title="02 — Quem sou eu">
             <span class="chapter-num">02</span>
+            <span class="chapter-title">Quem sou eu</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chapter-btn" data-goto="2" aria-label="03 — Trajetória" title="03 — Trajetória">
+            <span class="chapter-num">03</span>
             <span class="chapter-title">Trajetória</span>
           </button>
         </li>
         <li class="is-substep is-substep-first">
-          <button type="button" class="chapter-btn" data-goto="2" aria-label="2.1 — Rede + Itaú"
-            title="2.1 — Rede + Itaú">
-            <span class="chapter-num">2.1</span>
+          <button type="button" class="chapter-btn" data-goto="3" aria-label="3.1 — Rede + Itaú"
+            title="3.1 — Rede + Itaú">
+            <span class="chapter-num">3.1</span>
             <span class="chapter-title">Rede + Itaú</span>
           </button>
         </li>
         <li class="is-substep">
-          <button type="button" class="chapter-btn" data-goto="3" aria-label="2.2 — Rede + Itaú (Resultados)"
-            title="2.2 — Rede + Itaú (Resultados)">
-            <span class="chapter-num">2.2</span>
+          <button type="button" class="chapter-btn" data-goto="4" aria-label="3.2 — Rede + Itaú (Resultados)"
+            title="3.2 — Rede + Itaú (Resultados)">
+            <span class="chapter-num">3.2</span>
             <span class="chapter-title">Resultados</span>
           </button>
         </li>
         <li class="is-substep is-substep-last">
-          <button type="button" class="chapter-btn" data-goto="4" aria-label="2.3 — Segurança" title="2.3 — Segurança">
-            <span class="chapter-num">2.3</span>
+          <button type="button" class="chapter-btn" data-goto="5" aria-label="3.3 — Segurança" title="3.3 — Segurança">
+            <span class="chapter-num">3.3</span>
             <span class="chapter-title">Segurança</span>
           </button>
         </li>
         <li>
-          <button type="button" class="chapter-btn" data-goto="5" aria-label="03 — Gestão, Pessoas e Influência"
-            title="03 — Gestão, Pessoas e Influência">
-            <span class="chapter-num">03</span>
+          <button type="button" class="chapter-btn" data-goto="6" aria-label="04 — Gestão, Pessoas e Influência"
+            title="04 — Gestão, Pessoas e Influência">
+            <span class="chapter-num">04</span>
             <span class="chapter-title">Gestão</span>
           </button>
         </li>
         <li>
-          <button type="button" class="chapter-btn" data-goto="6" aria-label="04 — Futuro" title="04 — Futuro">
-            <span class="chapter-num">04</span>
+          <button type="button" class="chapter-btn" data-goto="7" aria-label="05 — Futuro" title="05 — Futuro">
+            <span class="chapter-num">05</span>
             <span class="chapter-title">Futuro</span>
           </button>
         </li>
         <li>
-          <button type="button" class="chapter-btn" data-goto="7" aria-label="05 — Obrigado" title="05 — Obrigado">
-            <span class="chapter-num">05</span>
+          <button type="button" class="chapter-btn" data-goto="8" aria-label="06 — Obrigado" title="06 — Obrigado">
+            <span class="chapter-num">06</span>
             <span class="chapter-title">Obrigado</span>
           </button>
         </li>
@@ -407,7 +1066,7 @@
           </svg>
         </button>
 
-        <span class="mobile-counter" id="mobileCounter" aria-hidden="true">01 / 08</span>
+        <span class="mobile-counter" id="mobileCounter" aria-hidden="true">01 / 09</span>
 
         <button type="button" class="arrow-btn" id="nextSlideBtn" aria-label="Próximo slide (seta direita)">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -449,43 +1108,48 @@
         </button>
         <button type="button" class="overview-card" data-overview-goto="1">
           <span class="ov-num">02</span>
-          <strong>Trajetória</strong>
-          <span>Capítulo</span>
+          <strong>Quem sou eu</strong>
+          <span>Perfil Pessoal</span>
         </button>
-        <button type="button" class="overview-card is-subcard" data-overview-goto="2">
-          <span class="ov-num">2.1</span>
-          <strong>Rede + Itaú</strong>
-          <span>Trajetória</span>
+        <button type="button" class="overview-card" data-overview-goto="2">
+          <span class="ov-num">03</span>
+          <strong>Trajetória</strong>
+          <span>Linha do Tempo</span>
         </button>
         <button type="button" class="overview-card is-subcard" data-overview-goto="3">
-          <span class="ov-num">2.2</span>
-          <strong>Rede + Itaú (Resultados)</strong>
-          <span>Trajetória</span>
+          <span class="ov-num">3.1</span>
+          <strong>Rede + Itaú</strong>
+          <span>Produtos &amp; Frentes</span>
         </button>
         <button type="button" class="overview-card is-subcard" data-overview-goto="4">
-          <span class="ov-num">2.3</span>
-          <strong>Segurança</strong>
-          <span>Trajetória</span>
+          <span class="ov-num">3.2</span>
+          <strong>Rede + Itaú (Resultados)</strong>
+          <span>5 Grandes Impactos</span>
         </button>
-        <button type="button" class="overview-card" data-overview-goto="5">
-          <span class="ov-num">03</span>
-          <strong>Gestão, Pessoas e Influência</strong>
-          <span>Capítulo</span>
+        <button type="button" class="overview-card is-subcard" data-overview-goto="5">
+          <span class="ov-num">3.3</span>
+          <strong>Segurança</strong>
+          <span>~5 anos em IAM</span>
         </button>
         <button type="button" class="overview-card" data-overview-goto="6">
           <span class="ov-num">04</span>
-          <strong>Futuro</strong>
-          <span>Capítulo</span>
+          <strong>Gestão, Pessoas e Influência</strong>
+          <span>Time, Promoções &amp; Méritos</span>
         </button>
         <button type="button" class="overview-card" data-overview-goto="7">
           <span class="ov-num">05</span>
+          <strong>Futuro</strong>
+          <span>Gerência &amp; Uma Só PJ</span>
+        </button>
+        <button type="button" class="overview-card" data-overview-goto="8">
+          <span class="ov-num">06</span>
           <strong>Obrigado</strong>
           <span>Encerramento</span>
         </button>
       </div>
 
       <div class="overview-footer">
-        <span>Atalhos: <kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>1</kbd>–<kbd>8</kbd> ir direto · <kbd>F</kbd> tela
+        <span>Atalhos: <kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>1</kbd>–<kbd>9</kbd> ir direto · <kbd>F</kbd> tela
           cheia · <kbd>Esc</kbd> fechar</span>
       </div>
     </div>

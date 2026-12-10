@@ -53,7 +53,7 @@
   const pad2 = (n) => String(n).padStart(2, '0');
 
   /**
-   * Resolves initial slide index from URL hash (e.g., #trajetoria, #2.1, or #3)
+   * Resolves initial slide index from URL hash (e.g., #quem-sou-eu, #3.1, or #3)
    */
   function getInitialSlideFromHash() {
     const rawHash = window.location.hash.replace(/^#/, '').trim().toLowerCase();
@@ -63,7 +63,7 @@
       return slugToIndex.get(rawHash);
     }
 
-    // Match explicit hierarchical codes like #2.1, #2.2, #2.3 before parseInt
+    // Match explicit hierarchical codes like #3.1, #3.2, #3.3 before parseInt
     if (rawHash.includes('.') && codeToIndex.has(rawHash)) {
       return codeToIndex.get(rawHash);
     }
