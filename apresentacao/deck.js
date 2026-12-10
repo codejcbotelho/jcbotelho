@@ -22,6 +22,7 @@
   const brandHomeBtn = document.getElementById('brandHomeBtn');
   const progressBar = document.getElementById('progressBar');
   const hudChapterIndex = document.getElementById('hudChapterIndex');
+  const hudChapterSep = document.getElementById('hudChapterSep');
   const hudChapterName = document.getElementById('hudChapterName');
   const mobileCounter = document.getElementById('mobileCounter');
   const announcer = document.getElementById('slideAnnouncer');
@@ -38,6 +39,11 @@
 
   const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
   const slugToIndex = new Map(slides.map((slide, idx) => [slide.dataset.slug, idx]));
+  const codeToIndex = new Map(
+    slides
+      .filter((slide) => slide.dataset.code)
+      .map((slide, idx) => [slide.dataset.code.toLowerCase(), idx])
+  );
 
   let currentIndex = 0;
   let lastWheelTime = 0;
@@ -47,7 +53,7 @@
   const pad2 = (n) => String(n).padStart(2, '0');
 
   /**
-   * Resolves initial slide index from URL hash (e.g., #historia or #3)
+   * Resolves initial slide index from URL hash (e.g., #trajetoria, #2.1, or #3)
    */
   function getInitialSlideFromHash() {
     const rawHash = window.location.hash.replace(/^#/, '').trim().toLowerCase();
@@ -57,9 +63,16 @@
       return slugToIndex.get(rawHash);
     }
 
-    const numeric = Number.parseInt(rawHash, 10);
-    if (!Number.isNaN(numeric) && numeric >= 1 && numeric <= totalSlides) {
-      return numeric - 1;
+    // Match explicit hierarchical codes like #2.1, #2.2, #2.3 before parseInt
+    if (rawHash.includes('.') && codeToIndex.has(rawHash)) {
+      return codeToIndex.get(rawHash);
+    }
+
+    if (/^\d+$/.test(rawHash)) {
+      const numeric = Number.parseInt(rawHash, 10);
+      if (numeric >= 1 && numeric <= totalSlides) {
+        return numeric - 1;
+      }
     }
 
     return 0;
@@ -100,14 +113,23 @@
 
     const activeSlide = slides[currentIndex];
     const title = activeSlide.dataset.title || `Slide ${currentIndex + 1}`;
+    const code = activeSlide.dataset.code || '';
     const slug = activeSlide.dataset.slug || String(currentIndex + 1);
     const humanIndex = pad2(currentIndex + 1);
     const humanTotal = pad2(totalSlides);
+    const displayLabel = code && code !== humanIndex ? `${code} · ${title}` : title;
 
     // Update HUD & progress rail
     if (hudChapterIndex) hudChapterIndex.textContent = humanIndex;
-    if (hudChapterName) hudChapterName.textContent = title;
+    if (hudChapterSep) hudChapterSep.textContent = `/ ${humanTotal}`;
+    if (hudChapterName) hudChapterName.textContent = displayLabel;
     if (mobileCounter) mobileCounter.textContent = `${humanIndex} / ${humanTotal}`;
+
+    if (brandHomeBtn) {
+      const isCover = currentIndex === 0;
+      brandHomeBtn.tabIndex = isCover ? -1 : 0;
+      brandHomeBtn.setAttribute('aria-hidden', String(isCover));
+    }
 
     if (progressBar) {
       const ratio = (currentIndex + 1) / totalSlides;
@@ -134,13 +156,14 @@
     });
 
     // Update document title & URL hash without cluttering browser history excessively
-    document.title = `${title} — JC Botelho | Apresentação Executiva`;
+    document.title =
+      currentIndex === 0 ? 'JC — Apresentação Executiva' : `${title} — JC | Apresentação Executiva`;
     if (updateHash && window.location.hash !== `#${slug}`) {
       history.replaceState(null, '', `#${slug}`);
     }
 
     if (announce && announcer) {
-      announcer.textContent = `Slide ${currentIndex + 1} de ${totalSlides}: ${title}`;
+      announcer.textContent = `Slide ${currentIndex + 1} de ${totalSlides}: ${displayLabel}`;
     }
   }
 
