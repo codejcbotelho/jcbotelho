@@ -630,76 +630,174 @@
         </header>
 
         <div class="slide-body" data-slot="content">
-          <!-- TODO: preencher os 5 grandes resultados com big numbers reais e impacto ao banco -->
-          <div class="results-bento-grid">
-            <article class="exec-card result-card result-span-2 motion-item" style="--stagger: 2">
-              <div class="result-card-top">
-                <span class="result-index">01</span>
-                <span class="origin-badge origin-rede">Rede</span>
-                <span class="placeholder-tag">A preencher</span>
-              </div>
-              <div class="result-big-number is-placeholder-value">+XX%</div>
-              <h3 class="result-title">Grande Resultado 01</h3>
-              <p class="result-impact">
-                <strong>Impacto ao banco:</strong> Descrever ganho de receita, eficiência, conversão ou escala
-                alcançado.
-              </p>
-            </article>
+          <div class="ecosystem-arena results-arena">
+            <!-- Lado Esquerdo: REDE (Resultados) -->
+            <section class="exec-card brand-pillar pillar-rede motion-item" style="--stagger: 2"
+              aria-label="Resultados na Rede">
+              <header class="brand-pillar-header">
+                <div class="brand-logo-box brand-logo-rede">
+                  <img src="assets/logo-rede.png" alt="Logo Rede" width="424" height="140">
+                </div>
+                <div class="brand-pillar-meta">
+                  <span class="brand-period">2018 — 2024</span>
+                  <span class="brand-scope">Canais Digitais</span>
+                </div>
+              </header>
 
-            <article class="exec-card result-card result-span-2 motion-item" style="--stagger: 3">
-              <div class="result-card-top">
-                <span class="result-index">02</span>
-                <span class="origin-badge origin-rede">Rede</span>
-                <span class="placeholder-tag">A preencher</span>
+              <div class="pillar-list-header">
+                <span>Resultados por Frente</span>
+                <span class="pillar-count">Impacto Mensurado</span>
               </div>
-              <div class="result-big-number is-placeholder-value">R$ XXM</div>
-              <h3 class="result-title">Grande Resultado 02</h3>
-              <p class="result-impact">
-                <strong>Impacto ao banco:</strong> Descrever economia, redução de risco ou valor financeiro gerado.
-              </p>
-            </article>
 
-            <article class="exec-card result-card result-span-2 motion-item" style="--stagger: 4">
-              <div class="result-card-top">
-                <span class="result-index">03</span>
-                <span class="origin-badge origin-rede">Rede</span>
-                <span class="placeholder-tag">A preencher</span>
-              </div>
-              <div class="result-big-number is-placeholder-value">-XX%</div>
-              <h3 class="result-title">Grande Resultado 03</h3>
-              <p class="result-impact">
-                <strong>Impacto ao banco:</strong> Descrever redução de incidentes, latência, custo operacional ou
-                fricção.
-              </p>
-            </article>
+              <ul class="product-slot-list">
+                <li class="product-slot-item result-slot-item">
+                  <span class="slot-num">01</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <strong>Projeto Thundera</strong>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">+200%</span>
+                      </div>
+                    </div>
+                    <span>Ganho de velocidade no carregamento do novo canal digital.</span>
+                  </div>
+                </li>
 
-            <article class="exec-card result-card result-span-3 motion-item" style="--stagger: 5">
-              <div class="result-card-top">
-                <span class="result-index">04</span>
-                <span class="origin-badge origin-itau">Itaú</span>
-                <span class="placeholder-tag">A preencher</span>
-              </div>
-              <div class="result-big-number is-placeholder-value">XXM+</div>
-              <h3 class="result-title">Grande Resultado 04</h3>
-              <p class="result-impact">
-                <strong>Impacto ao banco:</strong> Descrever escala de clientes, volume transacional ou marco de
-                integração.
-              </p>
-            </article>
+                <li class="product-slot-item result-slot-item">
+                  <span class="slot-num">02</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <strong>Relatório de Vendas / Recebimentos</strong>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">D+1 · 08h</span>
+                        <span class="result-metric-chip">30s → 300ms</span>
+                      </div>
+                    </div>
+                    <span>Vendas disponíveis em D+1 a partir das 08h; sumário de vendas para clientes atacado de 30s para 300ms.</span>
+                  </div>
+                </li>
 
-            <article class="exec-card result-card result-span-3 motion-item" style="--stagger: 6">
-              <div class="result-card-top">
-                <span class="result-index">05</span>
-                <span class="origin-badge origin-itau">Itaú</span>
-                <span class="placeholder-tag">A preencher</span>
+                <li class="product-slot-item result-slot-item">
+                  <span class="slot-num">03</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <strong>Login Rede</strong>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">12s → 300ms</span>
+                      </div>
+                    </div>
+                    <span>Modernização com saída do SharePoint para a cloud, reduzindo drasticamente o carregamento do login.</span>
+                  </div>
+                </li>
+
+                <li class="product-slot-item result-slot-item">
+                  <span class="slot-num">04</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <strong>Site Institucional</strong>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">1,5MM</span>
+                      </div>
+                    </div>
+                    <span>Eficiência de 1,5MM com o fim do contrato AEM e modernização para Contentstack / headless.</span>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Conector Central (+) -->
+            <div class="ecosystem-bridge motion-item" style="--stagger: 3" aria-hidden="true">
+              <span class="bridge-line"></span>
+              <span class="bridge-plus">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+              <span class="bridge-line"></span>
+            </div>
+
+            <!-- Lado Direito: ITAÚ (Resultados) -->
+            <section class="exec-card brand-pillar pillar-itau motion-item" style="--stagger: 4"
+              aria-label="Resultados no Itaú">
+              <header class="brand-pillar-header">
+                <div class="brand-logo-box brand-logo-itau">
+                  <img src="assets/logo-itau.png" alt="Logo Itaú" width="423" height="423">
+                </div>
+                <div class="brand-pillar-meta">
+                  <span class="brand-period">2024 — Atual</span>
+                  <span class="brand-scope">Shared Experience PJ</span>
+                </div>
+              </header>
+
+              <div class="pillar-list-header">
+                <span>Resultados por Frente</span>
+                <span class="pillar-count">Impacto Mensurado</span>
               </div>
-              <div class="result-big-number is-placeholder-value">99,X%</div>
-              <h3 class="result-title">Grande Resultado 05</h3>
-              <p class="result-impact">
-                <strong>Impacto ao banco:</strong> Descrever resiliência, disponibilidade ou entrega estratégica de alto
-                impacto.
-              </p>
-            </article>
+
+              <ul class="product-slot-list">
+                <li class="product-slot-item result-slot-item">
+                  <span class="slot-num">01</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <strong>Convivência Rede</strong>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">20% → 100%</span>
+                      </div>
+                    </div>
+                    <span>De 20% dos clientes domiciliados inicialmente para 100% dos usuários que acessam o IBPJ.</span>
+                  </div>
+                </li>
+
+                <li class="product-slot-item result-slot-item is-wip-item">
+                  <span class="slot-num">02</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <span class="result-title-inline">
+                        <strong>Kit Mínimo do Login</strong>
+                        <span class="status-wip-badge">WIP</span>
+                      </span>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">85% idEQ3</span>
+                      </div>
+                    </div>
+                    <span>85% dos usuários Rede já habilitados com idEQ3 na jornada de integração ao CIAM PJ.</span>
+                  </div>
+                </li>
+
+                <li class="product-slot-item result-slot-item is-wip-item">
+                  <span class="slot-num">03</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <span class="result-title-inline">
+                        <strong>App Computador</strong>
+                        <span class="status-wip-badge">WIP</span>
+                      </span>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">90% Win</span>
+                        <span class="result-metric-chip">70% macOS</span>
+                      </div>
+                    </div>
+                    <span>v0 da esteira Windows concluída e funcional (90%) e v0 da esteira macOS concluída (70%).</span>
+                  </div>
+                </li>
+
+                <li class="product-slot-item result-slot-item">
+                  <span class="slot-num">04</span>
+                  <div class="slot-copy">
+                    <div class="result-row-head">
+                      <strong>Regulatórios</strong>
+                      <div class="result-metrics-group">
+                        <span class="result-metric-chip">+20 APIs</span>
+                        <span class="result-metric-chip">+600 repos</span>
+                        <span class="result-metric-chip">+100 paths</span>
+                      </div>
+                    </div>
+                    <span>APIs tratadas no CNPJ alfanumérico, repositórios migrados (GitLab → GitHub) e paths adequados ao AR1344 (Gov 2.0).</span>
+                  </div>
+                </li>
+              </ul>
+            </section>
           </div>
         </div>
       </div>

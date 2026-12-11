@@ -39,7 +39,7 @@
 | 2 | `02` | `#quem-sou-eu` | **Quem sou eu** | ✅ Pronto | Foto `jc-botelho.jpeg`, nome `JC Botelho`, bloco **Essência** (*"Me considero uma pessoa genuína e com uma 'criatividade peculiar'"*), **Idade: `34 anos`**, **Onde moro: `Miracatu, SP`** (*Vale do Ribeira · Brasil*), **Formação** (`MBA em Gestão de Tecnologia FIAP 2020–2021` + `Bacharelado Sistemas de Informação UNIP 2010–2015`) e **Hobbies** (escrita/literatura, cinema/roteiro/HQs, games/projetos indie, tecnologia/IA). |
 | 3 | `03` | `#trajetoria` | **Trajetória** | ✅ Pronto | Linha do tempo horizontal em 3 fases (com espinha vertical em mobile): **Escolas de Informática** (`2010–2015`, cursos livres), **Agências de Publicidade** (`2015–2018`) e **Itaú + Rede** (`2018–Atual`) em destaque com trilha explícita `Júnior → Pleno → Sênior → Coordenador`. |
 | 4 | `3.1` | `#rede-itau` | **Rede + Itaú** | ✅ Pronto | Layout dual com **Rede** (`2018–2024`, *Canais Digitais*: Projeto Thundera, Relatório de Vendas/Recebimentos em AWS 2018, Login Rede on-prem→AWS, Site Institucional AEM→headless) e **Itaú** (`2024–Atual`, *Shared Experience PJ*: Convivência Rede no IBPJ, `WIP` Kit Mínimo do Login/CIAM PJ, `WIP` App Computador/chassi, Regulatórios CNPJ alfanumérico/PCI/vulnerabilidades). |
-| 5 | `3.2` | `#rede-itau-resultados` | **Rede + Itaú · Resultados** | ⏳ Pendente de dados | Bento grid com **5 cards** (3 no topo + 2 âncoras na base), cada um com badge de origem (`Rede`/`Itaú`), espaço para **Big Number**, título e linha **Impacto ao banco**. |
+| 5 | `3.2` | `#rede-itau-resultados` | **Rede + Itaú · Resultados** | ✅ Pronto | Mesma arena dual de `3.1` (`Rede` + `Itaú`) com os indicadores quantificados de todas as 8 frentes: **Rede** (`+200%` Thundera, `D+1 · 08h` e `30s → 300ms` Relatório de Vendas/Recebimentos, `12s → 300ms` Login Rede, `1,5MM` Site Institucional Contentstack/headless) e **Itaú** (`20% → 100%` Convivência Rede IBPJ, `85% idEQ3` Kit Mínimo do Login, `90% Win` / `70% macOS` App Computador, `+20 APIs` / `+600 repos` / `+100 paths` Regulatórios). |
 | 6 | `3.3` | `#seguranca` | **Segurança** | ✅ Pronto *(ajustável)* | Destaque hero **`~5 anos` à frente de Identity & Access Management (IAM)** + 4 pilares: *Identidade & Autenticação*, *Segurança sem Fricção*, *Governança & Risco* e *Identidade como Elo Estratégico*. |
 | 7 | `04` | `#gestao-pessoas-influencia` | **Gestão, Pessoas e Influência** | ⏳ Pendente de números | 3 cards de **Big Numbers** (*Pessoas sob Gestão*, *Promoções* e *Méritos* com placeholders `+XX` / `XX`) + barra de 3 princípios (*Desenvolvimento Intencional*, *Autonomia com Responsabilidade*, *Influência Transversal*). |
 | 8 | `05` | `#futuro` | **Futuro** | ✅ Pronto *(ajustável)* | Pergunta central *"Por que eu me considero apto a assumir uma oportunidade de Gerência?"*, tese principal conectando **Rede + Uma Só PJ** e 3 pilares (*Profundidade na Rede*, *Agenda Uma Só PJ*, *Conexão & Escala em Gestão*). |
@@ -54,13 +54,8 @@ Quando retomar no outro computador, basta informar os itens abaixo (todos marcad
 ### 4.1 Slide `3.1` — Rede + Itaú (`#rede-itau`) — ✅ Concluído
 - Todas as 4 frentes da **Rede** e 4 frentes do **Itaú** (incluindo badges `WIP`) preenchidas e validadas com zero scroll em `1280×720` e `1440×900`.
 
-### 4.2 Slide `3.2` — Rede + Itaú · Resultados (`#rede-itau-resultados`)
-- **5 Grandes Resultados** (misturando momentos na **Rede** e no **Itaú**), informando para cada um:
-  1. Origem (`Rede` ou `Itaú` — classes `.origin-rede` ou `.origin-itau`)
-  2. Big Number (ex.: `+42%`, `R$ 15M`, `-60%`, `2M+`, `99,98%`)
-  3. Título curto do resultado
-  4. Impacto objetivo ao banco (1–2 linhas)
-- **Ao preencher:** remover `<span class="placeholder-tag">A preencher</span>` e a classe `.is-placeholder-value` dos `.result-big-number` (usar cor luminosa ou gradiente de destaque).
+### 4.2 Slide `3.2` — Rede + Itaú · Resultados (`#rede-itau-resultados`) — ✅ Concluído
+- Reconstruído espelhando exatamente o layout dual de `3.1` com os resultados reais das 4 frentes da **Rede** e 4 frentes do **Itaú**; validado com zero scroll em `1280×720` e `1440×900`.
 
 ### 4.3 Slide `04` — Gestão, Pessoas e Influência (`#gestao-pessoas-influencia`)
 - **Pessoas que passaram sob minha gestão:** big number real (ex.: `+25`).

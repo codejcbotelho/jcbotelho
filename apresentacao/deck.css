@@ -1655,93 +1655,78 @@ body[data-direction="prev"] .slide:not(.is-active) .motion-item {
 }
 
 /* ----------------------------------------------------------------------------
-   7.4 SLIDE 3.2 — REDE + ITAÚ (RESULTADOS — 5 BIG NUMBERS BENTO)
+   7.4 SLIDE 3.2 — REDE + ITAÚ (RESULTADOS — DUAL ARENA COM INDICADORES)
    ---------------------------------------------------------------------------- */
-.results-bento-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 14px;
+.results-arena .brand-pillar {
+  padding: 15px 20px;
+  gap: 10px;
 }
 
-.result-span-2 {
-  grid-column: span 2;
+.results-arena .brand-pillar-header {
+  padding-bottom: 10px;
+  min-height: 46px;
 }
 
-.result-span-3 {
-  grid-column: span 3;
+.results-arena .product-slot-list {
+  gap: 7px;
 }
 
-.result-card {
-  padding: 18px 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+.results-arena .product-slot-item {
+  padding: 8px 12px;
 }
 
-.result-card-top {
+.result-row-head {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 10px;
 }
 
-.result-index {
+.result-title-inline {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 0;
+}
+
+.result-metrics-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.result-metric-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.74rem;
   font-weight: 800;
-  color: var(--text-muted);
+  letter-spacing: 0.01em;
+  line-height: 1.15;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: #ffffff;
+  background: rgba(236, 112, 0, 0.22);
+  border: 1px solid rgba(236, 112, 0, 0.62);
+  box-shadow: inset 0 1px 0 rgba(255, 215, 179, 0.16);
 }
 
-.origin-badge {
-  padding: 2px 8px;
-  font-size: 0.64rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+.pillar-itau .result-metric-chip {
+  color: #f0f7ff;
+  background: rgba(22, 96, 216, 0.34);
+  border-color: rgba(147, 197, 253, 0.56);
+  box-shadow: inset 0 1px 0 rgba(219, 234, 254, 0.16);
 }
 
-.origin-rede {
-  color: #ffd7b3;
-  background: rgba(236, 112, 0, 0.18);
-  border: 1px solid rgba(236, 112, 0, 0.45);
-}
-
-.origin-itau {
-  color: #dbeafe;
-  background: rgba(22, 96, 216, 0.28);
-  border: 1px solid rgba(96, 165, 250, 0.45);
-}
-
-.result-big-number {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(1.85rem, 2.8vw, 2.55rem);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.03em;
-  font-variant-numeric: tabular-nums;
-  margin-top: 2px;
-}
-
-.result-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.94rem;
-  font-weight: 700;
-  color: var(--text-primary);
-  line-height: 1.25;
-}
-
-.result-impact {
-  margin-top: auto;
-  padding-top: 10px;
-  border-top: 1px solid var(--border-subtle);
-  font-size: 0.79rem;
-  line-height: 1.48;
+.results-arena .slot-copy > span {
+  font-size: 0.74rem;
+  line-height: 1.38;
   color: var(--text-secondary);
-}
-
-.result-impact strong {
-  color: var(--text-accent);
-  font-weight: 600;
 }
 
 /* ----------------------------------------------------------------------------
@@ -2511,19 +2496,6 @@ body[data-direction="prev"] .slide:not(.is-active) .motion-item {
     border-right: 1px solid var(--border-subtle);
   }
 
-  .results-bento-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .result-span-2,
-  .result-span-3 {
-    grid-column: span 1;
-  }
-
-  .result-card:last-child {
-    grid-column: 1 / -1;
-  }
-
   .people-kpi-grid,
   .people-principles-bar,
   .future-bridge-grid {
@@ -2564,8 +2536,7 @@ body[data-direction="prev"] .slide:not(.is-active) .motion-item {
   .about-quick-row,
   .education-pair,
   .hobbies-grid,
-  .security-pillars-grid,
-  .results-bento-grid {
+  .security-pillars-grid {
     grid-template-columns: 1fr;
   }
 
