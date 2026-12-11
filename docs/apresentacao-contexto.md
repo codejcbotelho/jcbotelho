@@ -36,9 +36,9 @@
 | # | Código | Slug (`#hash`) | Título | Status | Resumo do Conteúdo Atual |
 |---|---|---|---|---|---|
 | 1 | `01` | `#capa` | **JC** | ✅ Pronto | Esfera pulsante central com iniciais `JC` (inalterada). |
-| 2 | `02` | `#quem-sou-eu` | **Quem sou eu** | ✅ Pronto | Foto `jc-botelho.jpeg`, nome/cargo, bloco **Essência** (*"Me considero uma pessoa genuína e com uma 'criatividade peculiar'"*), **Idade: `34 anos`**, **Onde moro: `São Paulo, SP`**, **Formação** (`MBA FIAP 2020–2021` + `Bacharelado Sistemas de Informação UNIP 2010–2015`) e **Hobbies** (escrita/literatura, cinema/roteiro/HQs, games/projetos indie, tecnologia/IA). |
-| 3 | `03` | `#trajetoria` | **Trajetória** | ✅ Pronto | Linha do tempo horizontal em 3 fases: **Escolas de Informática** (`2010–2015`, cursos livres), **Agências de Publicidade** (`2015–2018`) e **Itaú + Rede** (`2018–Atual`) em destaque com trilha explícita `Júnior → Pleno → Sênior → Coordenador`. |
-| 4 | `3.1` | `#rede-itau` | **Rede + Itaú** | ⏳ Pendente de listas | Layout dual com logo transparente da **Rede** à esquerda (`2018–2024`) e **Itaú** à direita (`2024–Atual`), conectados por `+`. Contém 4 slots placeholder em cada lado para inserir os produtos/frentes liderados. |
+| 2 | `02` | `#quem-sou-eu` | **Quem sou eu** | ✅ Pronto | Foto `jc-botelho.jpeg`, nome `JC Botelho`, bloco **Essência** (*"Me considero uma pessoa genuína e com uma 'criatividade peculiar'"*), **Idade: `34 anos`**, **Onde moro: `Miracatu, SP`** (*Vale do Ribeira · Brasil*), **Formação** (`MBA em Gestão de Tecnologia FIAP 2020–2021` + `Bacharelado Sistemas de Informação UNIP 2010–2015`) e **Hobbies** (escrita/literatura, cinema/roteiro/HQs, games/projetos indie, tecnologia/IA). |
+| 3 | `03` | `#trajetoria` | **Trajetória** | ✅ Pronto | Linha do tempo horizontal em 3 fases (com espinha vertical em mobile): **Escolas de Informática** (`2010–2015`, cursos livres), **Agências de Publicidade** (`2015–2018`) e **Itaú + Rede** (`2018–Atual`) em destaque com trilha explícita `Júnior → Pleno → Sênior → Coordenador`. |
+| 4 | `3.1` | `#rede-itau` | **Rede + Itaú** | ✅ Pronto | Layout dual com **Rede** (`2018–2024`, *Canais Digitais*: Projeto Thundera, Relatório de Vendas/Recebimentos em AWS 2018, Login Rede on-prem→AWS, Site Institucional AEM→headless) e **Itaú** (`2024–Atual`, *Shared Experience PJ*: Convivência Rede no IBPJ, `WIP` Kit Mínimo do Login/CIAM PJ, `WIP` App Computador/chassi, Regulatórios CNPJ alfanumérico/PCI/vulnerabilidades). |
 | 5 | `3.2` | `#rede-itau-resultados` | **Rede + Itaú · Resultados** | ⏳ Pendente de dados | Bento grid com **5 cards** (3 no topo + 2 âncoras na base), cada um com badge de origem (`Rede`/`Itaú`), espaço para **Big Number**, título e linha **Impacto ao banco**. |
 | 6 | `3.3` | `#seguranca` | **Segurança** | ✅ Pronto *(ajustável)* | Destaque hero **`~5 anos` à frente de Identity & Access Management (IAM)** + 4 pilares: *Identidade & Autenticação*, *Segurança sem Fricção*, *Governança & Risco* e *Identidade como Elo Estratégico*. |
 | 7 | `04` | `#gestao-pessoas-influencia` | **Gestão, Pessoas e Influência** | ⏳ Pendente de números | 3 cards de **Big Numbers** (*Pessoas sob Gestão*, *Promoções* e *Méritos* com placeholders `+XX` / `XX`) + barra de 3 princípios (*Desenvolvimento Intencional*, *Autonomia com Responsabilidade*, *Influência Transversal*). |
@@ -51,10 +51,8 @@
 
 Quando retomar no outro computador, basta informar os itens abaixo (todos marcados com comentários `<!-- TODO: ... -->` e classes `.placeholder-tag` / `.is-placeholder-value` / `.is-placeholder-slot` em `apresentacao/index.html`):
 
-### 4.1 Slide `3.1` — Rede + Itaú (`#rede-itau`)
-- **Produtos / Frentes na Rede:** lista com nome de cada produto/frente à frente e breve descrição (1 linha). *(Pode ter mais ou menos que 4 itens — o layout flexível comporta facilmente 3 a 6 itens por coluna; acima de 5, ajustar padding vertical em `.product-slot-item` para manter zero scroll em `1280×720`.)*
-- **Produtos / Frentes no Itaú:** mesma estrutura para as frentes atuais no banco.
-- **Ao preencher:** remover as tags `<span class="placeholder-tag">Lista a preencher</span>` e a classe `.is-placeholder-slot` dos `<li>`.
+### 4.1 Slide `3.1` — Rede + Itaú (`#rede-itau`) — ✅ Concluído
+- Todas as 4 frentes da **Rede** e 4 frentes do **Itaú** (incluindo badges `WIP`) preenchidas e validadas com zero scroll em `1280×720` e `1440×900`.
 
 ### 4.2 Slide `3.2` — Rede + Itaú · Resultados (`#rede-itau-resultados`)
 - **5 Grandes Resultados** (misturando momentos na **Rede** e no **Itaú**), informando para cada um:
