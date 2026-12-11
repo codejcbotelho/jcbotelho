@@ -25,6 +25,8 @@
   const hudChapterSep = document.getElementById('hudChapterSep');
   const hudChapterName = document.getElementById('hudChapterName');
   const mobileCounter = document.getElementById('mobileCounter');
+  const timerBtn = document.getElementById('presentationTimer');
+  const timerValueEl = document.getElementById('timerValue');
   const announcer = document.getElementById('slideAnnouncer');
   const chapterBtns = Array.from(document.querySelectorAll('.chapter-btn'));
 
@@ -50,7 +52,107 @@
   let wheelLockMs = 760;
   let lastFocusedBeforeModal = null;
 
+  // Presentation elapsed timer state (starts when leaving Slide 0 -> Slide 1+)
+  let timerStarted = false;
+  let timerRunning = false;
+  let timerAccumulatedMs = 0;
+  let timerStartedAt = 0;
+  let timerIntervalId = null;
+
   const pad2 = (n) => String(n).padStart(2, '0');
+
+  function formatElapsed(ms) {
+    const totalSeconds = Math.floor(Math.max(0, ms) / 1000);
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+    if (hours > 0) {
+      return `${pad2(hours)}:${pad2(minutes)}:${pad2(seconds)}`;
+    }
+    return `${pad2(minutes)}:${pad2(seconds)}`;
+  }
+
+  function renderTimer() {
+    if (!timerBtn || !timerValueEl) return;
+    const elapsedMs = timerRunning
+      ? timerAccumulatedMs + (Date.now() - timerStartedAt)
+      : timerAccumulatedMs;
+    const formatted = formatElapsed(elapsedMs);
+    if (timerValueEl.textContent !== formatted) {
+      timerValueEl.textContent = formatted;
+      const stateText = timerRunning ? 'em andamento' : 'pausado';
+      timerBtn.setAttribute(
+        'aria-label',
+        `Tempo decorrido da apresentação: ${formatted} (${stateText}). Clique para pausar ou retomar.`
+      );
+    }
+  }
+
+  function startTimer() {
+    if (!timerBtn || !timerValueEl) return;
+    if (timerIntervalId) {
+      clearInterval(timerIntervalId);
+      timerIntervalId = null;
+    }
+    timerStarted = true;
+    timerRunning = true;
+    timerStartedAt = Date.now();
+    timerBtn.classList.remove('is-hidden', 'is-paused');
+    timerBtn.tabIndex = 0;
+    timerBtn.setAttribute('aria-hidden', 'false');
+    renderTimer();
+    timerIntervalId = setInterval(renderTimer, 250);
+  }
+
+  function toggleTimerPause() {
+    if (!timerBtn || !timerStarted) return;
+    if (timerRunning) {
+      timerAccumulatedMs += Date.now() - timerStartedAt;
+      timerRunning = false;
+      if (timerIntervalId) {
+        clearInterval(timerIntervalId);
+        timerIntervalId = null;
+      }
+      timerBtn.classList.add('is-paused');
+      const formatted = formatElapsed(timerAccumulatedMs);
+      timerBtn.setAttribute(
+        'aria-label',
+        `Tempo decorrido da apresentação: ${formatted} (pausado). Clique para retomar.`
+      );
+    } else {
+      timerRunning = true;
+      timerStartedAt = Date.now();
+      timerBtn.classList.remove('is-paused');
+      renderTimer();
+      timerIntervalId = setInterval(renderTimer, 250);
+    }
+  }
+
+  function resetTimer({ hide = false } = {}) {
+    if (!timerBtn || !timerValueEl) return;
+    if (timerIntervalId) {
+      clearInterval(timerIntervalId);
+      timerIntervalId = null;
+    }
+    timerAccumulatedMs = 0;
+    timerStartedAt = 0;
+    timerRunning = false;
+    timerValueEl.textContent = '00:00';
+
+    if (hide) {
+      timerStarted = false;
+      timerBtn.classList.add('is-hidden');
+      timerBtn.classList.remove('is-paused');
+      timerBtn.tabIndex = -1;
+      timerBtn.setAttribute('aria-hidden', 'true');
+      timerBtn.setAttribute(
+        'aria-label',
+        'Tempo decorrido da apresentação: 00:00. Clique para pausar ou retomar.'
+      );
+    } else {
+      startTimer();
+    }
+  }
 
   /**
    * Resolves initial slide index from URL hash (e.g., #quem-sou-eu, #3.1, or #3)
@@ -140,6 +242,13 @@
       const isCover = currentIndex === 0;
       brandHomeBtn.tabIndex = isCover ? -1 : 0;
       brandHomeBtn.setAttribute('aria-hidden', String(isCover));
+    }
+
+    // Start elapsed timer automatically upon leaving Slide 0 -> Slide 1+; reset & hide on Slide 0
+    if (currentIndex === 0) {
+      resetTimer({ hide: true });
+    } else if (!timerStarted) {
+      startTimer();
     }
 
     if (progressBar) {
@@ -345,6 +454,11 @@
   if (startDeckBtn) startDeckBtn.addEventListener('click', () => goToSlide(1));
   if (restartDeckBtn) restartDeckBtn.addEventListener('click', () => goToSlide(0));
   if (brandHomeBtn) brandHomeBtn.addEventListener('click', () => goToSlide(0));
+
+  if (timerBtn) {
+    timerBtn.addEventListener('click', toggleTimerPause);
+    timerBtn.addEventListener('dblclick', () => resetTimer({ hide: false }));
+  }
 
   chapterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {

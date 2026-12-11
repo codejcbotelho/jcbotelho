@@ -1232,25 +1232,35 @@
         </li>
       </ol>
 
-      <!-- Setas Anterior / Próximo -->
-      <div class="dock-arrows">
-        <button type="button" class="arrow-btn" id="prevSlideBtn" aria-label="Slide anterior (seta esquerda)" disabled>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            aria-hidden="true">
-            <line x1="19" y1="12" x2="5" y2="12" />
-            <polyline points="12 19 5 12 12 5" />
-          </svg>
+      <!-- Contador de tempo + Setas Anterior / Próximo -->
+      <div class="dock-right">
+        <button type="button" class="dock-timer is-hidden" id="presentationTimer"
+          aria-label="Tempo decorrido da apresentação: 00:00. Clique para pausar ou retomar."
+          title="Tempo da apresentação (clique para pausar/retomar · duplo clique para zerar)" tabindex="-1"
+          aria-hidden="true">
+          <span class="timer-indicator" aria-hidden="true"></span>
+          <span class="timer-value" id="timerValue">00:00</span>
         </button>
 
-        <span class="mobile-counter" id="mobileCounter" aria-hidden="true">01 / 09</span>
+        <div class="dock-arrows">
+          <button type="button" class="arrow-btn" id="prevSlideBtn" aria-label="Slide anterior (seta esquerda)" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="12 19 5 12 12 5" />
+            </svg>
+          </button>
 
-        <button type="button" class="arrow-btn" id="nextSlideBtn" aria-label="Próximo slide (seta direita)">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            aria-hidden="true">
-            <line x1="5" y1="12" x2="19" y2="12" />
-            <polyline points="12 5 19 12 12 19" />
-          </svg>
-        </button>
+          <span class="mobile-counter" id="mobileCounter" aria-hidden="true">01 / 09</span>
+
+          <button type="button" class="arrow-btn" id="nextSlideBtn" aria-label="Próximo slide (seta direita)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </nav>

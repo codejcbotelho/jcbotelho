@@ -2281,6 +2281,86 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
   opacity: 1;
 }
 
+.dock-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.dock-timer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(0, 18, 52, 0.56);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transition:
+    opacity 0.32s var(--ease-expo),
+    transform 0.32s var(--ease-expo),
+    border-color var(--duration-ui) ease,
+    background-color var(--duration-ui) ease,
+    color var(--duration-ui) ease,
+    visibility 0s linear 0s;
+}
+
+.dock-timer:hover {
+  border-color: var(--border-bright);
+  background: rgba(0, 41, 107, 0.65);
+}
+
+.dock-timer.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate3d(8px, 0, 0);
+  transition:
+    opacity 0.22s ease,
+    transform 0.22s ease,
+    visibility 0s linear 0.22s;
+}
+
+.timer-indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-dot);
+  background: var(--accent-signal-bright);
+  box-shadow: 0 0 10px rgba(236, 112, 0, 0.85);
+  animation: timerLivePulse 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+.dock-timer.is-paused {
+  border-color: var(--border-subtle);
+  color: var(--text-muted);
+}
+
+.dock-timer.is-paused .timer-indicator {
+  background: var(--text-muted);
+  box-shadow: none;
+  animation: none;
+}
+
+@keyframes timerLivePulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.42;
+    transform: scale(0.84);
+  }
+}
+
 .dock-arrows {
   display: flex;
   align-items: center;
@@ -2651,8 +2731,23 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
     display: none;
   }
 
-  .dock-arrows {
+  .dock-right {
     width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .dock-timer {
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+
+  .dock-timer.is-hidden {
+    display: none;
+  }
+
+  .dock-arrows {
+    flex: 1;
     justify-content: space-between;
   }
 
