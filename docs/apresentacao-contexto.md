@@ -41,7 +41,7 @@
 | 4 | `3.1` | `#rede-itau` | **Rede + Itaú** | ✅ Pronto | Layout dual com **Rede** (`2018–2024`, *Canais Digitais*: Projeto Thundera, Relatório de Vendas/Recebimentos em AWS 2018, Login Rede on-prem→AWS, Site Institucional AEM→headless) e **Itaú** (`2024–Atual`, *Shared Experience PJ*: Convivência Rede no IBPJ, `WIP` Kit Mínimo do Login/CIAM PJ, `WIP` App Computador/chassi, Regulatórios CNPJ alfanumérico/PCI/vulnerabilidades). |
 | 5 | `3.2` | `#rede-itau-resultados` | **Rede + Itaú · Resultados** | ✅ Pronto | Mesma arena dual de `3.1` (`Rede` + `Itaú`) com os indicadores quantificados de todas as 8 frentes: **Rede** (`+200%` Thundera, `D+1 · 08h` e `30s → 300ms` Relatório de Vendas/Recebimentos, `12s → 300ms` Login Rede, `1,5MM` Site Institucional Contentstack/headless) e **Itaú** (`20% → 100%` Convivência Rede IBPJ, `85% idEQ3` Kit Mínimo do Login, `90% Win` / `70% macOS` App Computador, `+20 APIs` / `+600 repos` / `+100 paths` Regulatórios). |
 | 6 | `3.3` | `#seguranca` | **Segurança** | ✅ Pronto *(ajustável)* | Destaque hero **`~5 anos` à frente de Identity & Access Management (IAM)** + 4 pilares: *Identidade & Autenticação*, *Segurança sem Fricção*, *Governança & Risco* e *Identidade como Elo Estratégico*. |
-| 7 | `04` | `#gestao-pessoas-influencia` | **Gestão, Pessoas e Influência** | ⏳ Pendente de números | 3 cards de **Big Numbers** (*Pessoas sob Gestão*, *Promoções* e *Méritos* com placeholders `+XX` / `XX`) + barra de 3 princípios (*Desenvolvimento Intencional*, *Autonomia com Responsabilidade*, *Influência Transversal*). |
+| 7 | `04` | `#gestao-pessoas-influencia` | **Gestão, Pessoas e Influência** | ✅ Pronto | 3 cards de **Big Numbers** preenchidos: **`+80`** (*Pessoas sob Gestão*), **`+10`** (*Promoções · Desde 2022*) e **`+20`** (*Méritos*) + barra de 3 princípios (*Desenvolvimento Intencional*, *Autonomia com Responsabilidade*, *Influência Transversal*). |
 | 8 | `05` | `#futuro` | **Futuro** | ✅ Pronto *(ajustável)* | Pergunta central *"Por que eu me considero apto a assumir uma oportunidade de Gerência?"*, tese principal conectando **Rede + Uma Só PJ** e 3 pilares (*Profundidade na Rede*, *Agenda Uma Só PJ*, *Conexão & Escala em Gestão*). |
 | 9 | `06` | `#obrigado` | **Obrigado** | ✅ Pronto | Encerramento simétrico com assinatura `João Claudio Botelho Rosa · JC` e botão `#restartDeckBtn` (`Voltar ao início`). |
 
@@ -57,11 +57,8 @@ Quando retomar no outro computador, basta informar os itens abaixo (todos marcad
 ### 4.2 Slide `3.2` — Rede + Itaú · Resultados (`#rede-itau-resultados`) — ✅ Concluído
 - Reconstruído espelhando exatamente o layout dual de `3.1` com os resultados reais das 4 frentes da **Rede** e 4 frentes do **Itaú**; validado com zero scroll em `1280×720` e `1440×900`.
 
-### 4.3 Slide `04` — Gestão, Pessoas e Influência (`#gestao-pessoas-influencia`)
-- **Pessoas que passaram sob minha gestão:** big number real (ex.: `+25`).
-- **Promoções conquistadas:** big number real.
-- **Méritos:** big number real.
-- **Ao preencher:** remover `<span class="placeholder-tag">Definir</span>` e a classe `.is-placeholder-value` dos `.people-big-num`.
+### 4.3 Slide `04` — Gestão, Pessoas e Influência (`#gestao-pessoas-influencia`) — ✅ Concluído
+- Big numbers preenchidos (`+80` pessoas sob gestão, `+10` promoções desde 2022, `+20` méritos), todos os placeholders removidos e layout validado com zero scroll em `1280×720` e `1440×900`. Todos os 9 slides estão completos.
 
 ### 4.4 Revisões opcionais (se desejar ajustar depois)
 - Confirmar se quer refinar **Onde moro** (`São Paulo, SP` → cidade/bairro específico) ou ajustar algum item da lista de **Hobbies** no Slide `02`.

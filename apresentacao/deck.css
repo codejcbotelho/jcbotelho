@@ -1846,14 +1846,40 @@ body[data-direction="prev"] .slide:not(.is-active) .motion-item {
   box-shadow: inset 0 2px 0 var(--accent-signal);
 }
 
+.kpi-period-tag {
+  margin-left: auto;
+  padding: 2px 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  color: #ffd7b3;
+  background: rgba(236, 112, 0, 0.16);
+  border: 1px solid var(--border-accent);
+  white-space: nowrap;
+}
+
 .people-big-num {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2.6rem, 4.4vw, 3.6rem);
   font-weight: 800;
-  line-height: 1.02;
+  line-height: 1.04;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
   margin: 4px 0;
+  background: linear-gradient(180deg, #ffffff 15%, #dbeafe 78%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.people-kpi-card.is-accent-card .people-big-num {
+  background: linear-gradient(180deg, #ffffff 12%, #ffe0c2 68%, #ff9d42 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .people-kpi-desc {
