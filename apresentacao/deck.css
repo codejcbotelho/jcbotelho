@@ -1820,55 +1820,9 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
 }
 
 .security-hero-desc {
-  font-size: 0.83rem;
-  line-height: 1.54;
+  font-size: 0.86rem;
+  line-height: 1.6;
   color: var(--text-secondary);
-}
-
-.security-rollout-box {
-  margin-top: 6px;
-  padding: 12px 14px;
-  background: rgba(0, 12, 34, 0.7);
-  border: 1px solid var(--border-accent);
-  border-left: 3px solid var(--accent-signal);
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.rollout-kicker {
-  font-size: 0.64rem;
-  font-weight: 700;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-  color: var(--accent-signal-bright);
-}
-
-.rollout-stat-row {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-}
-
-.rollout-num {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.38rem;
-  font-weight: 800;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-  color: #ffffff;
-  flex-shrink: 0;
-}
-
-.rollout-copy {
-  font-size: 0.76rem;
-  line-height: 1.42;
-  color: var(--text-secondary);
-}
-
-.rollout-copy strong {
-  color: #ffd7b3;
-  font-weight: 600;
 }
 
 .security-pillars-grid {

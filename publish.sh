@@ -12,12 +12,14 @@ aws s3 sync ./ s3://jcbotelho.com --acl public-read \
   --exclude ".gitignore" \
   --exclude ".agents/*" \
   --exclude "AGENTS.md" \
+  --exclude "CLAUDE.md" \
   --exclude "GEMINI.md" \
   --exclude "publish.sh" \
   --exclude "compress_assets.py" \
   --exclude "plan.md" \
   --exclude "README.md" \
   --exclude "docs/*" \
+  --exclude "downloads/toro-dedo/*" \
   --exclude "replaces/*" \
   --exclude "clone.sh" \
   --exclude "replaces.sh" \
