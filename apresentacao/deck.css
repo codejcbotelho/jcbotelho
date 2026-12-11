@@ -1760,11 +1760,11 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
 }
 
 .security-hero-card {
-  padding: 28px 26px;
+  padding: 22px 24px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
   border-color: var(--border-medium);
   background: linear-gradient(155deg, rgba(0, 38, 102, 0.72) 0%, rgba(0, 14, 41, 0.84) 100%);
   box-shadow:
@@ -1772,20 +1772,26 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
     0 20px 44px rgba(0, 6, 20, 0.42);
 }
 
+.security-hero-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .security-emblem {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 52px;
-  height: 52px;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
   border: 1px solid var(--border-accent);
   background: rgba(236, 112, 0, 0.14);
   color: #ffd7b3;
-  margin-bottom: 4px;
 }
 
 .security-kicker {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1794,7 +1800,7 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
 
 .security-big-stat {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(2.8rem, 4.8vw, 4rem);
+  font-size: clamp(2.5rem, 4.2vw, 3.5rem);
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.04em;
@@ -1807,16 +1813,62 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
 
 .security-hero-title {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.15rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--text-primary);
-  line-height: 1.3;
+  line-height: 1.28;
 }
 
 .security-hero-desc {
-  font-size: 0.88rem;
-  line-height: 1.62;
+  font-size: 0.83rem;
+  line-height: 1.54;
   color: var(--text-secondary);
+}
+
+.security-rollout-box {
+  margin-top: 6px;
+  padding: 12px 14px;
+  background: rgba(0, 12, 34, 0.7);
+  border: 1px solid var(--border-accent);
+  border-left: 3px solid var(--accent-signal);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rollout-kicker {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--accent-signal-bright);
+}
+
+.rollout-stat-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.rollout-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.38rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.rollout-copy {
+  font-size: 0.76rem;
+  line-height: 1.42;
+  color: var(--text-secondary);
+}
+
+.rollout-copy strong {
+  color: #ffd7b3;
+  font-weight: 600;
 }
 
 .security-pillars-grid {
@@ -1826,22 +1878,65 @@ body[data-transition="morph"] .slide[data-morph-group].is-active .morph-reveal {
 }
 
 .security-pillar-card {
-  padding: 20px;
+  padding: 18px 20px;
   display: flex;
   flex-direction: column;
 }
 
+.security-pillar-card.is-highlight-pillar {
+  border-color: var(--border-accent);
+  box-shadow: inset 0 2px 0 var(--accent-signal);
+}
+
+.pillar-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.pillar-card-head .pillar-icon {
+  margin-bottom: 0;
+}
+
+.pillar-live-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  color: #ffd7b3;
+  background: rgba(236, 112, 0, 0.16);
+  border: 1px solid var(--border-accent);
+  white-space: nowrap;
+}
+
+.pillar-live-tag::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: var(--radius-dot);
+  background: var(--accent-signal-bright);
+  box-shadow: 0 0 8px rgba(236, 112, 0, 0.85);
+}
+
 .security-pillar-card h4 {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   font-weight: 700;
   color: var(--text-primary);
   margin-bottom: 6px;
 }
 
 .security-pillar-card p {
-  font-size: 0.82rem;
-  line-height: 1.54;
+  font-size: 0.8rem;
+  line-height: 1.5;
   color: var(--text-secondary);
 }
 
