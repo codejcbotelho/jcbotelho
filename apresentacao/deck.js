@@ -82,12 +82,23 @@
    * Navigates cleanly to target slide index with directional choreography
    */
   function goToSlide(targetIndex, { updateHash = true, announce = true } = {}) {
+    const prevIndex = currentIndex;
     const clamped = Math.max(0, Math.min(totalSlides - 1, targetIndex));
-    const direction = clamped >= currentIndex ? 'next' : 'prev';
+    const direction = clamped >= prevIndex ? 'next' : 'prev';
+
+    const prevSlide = slides[prevIndex];
+    const nextSlideEl = slides[clamped];
+    const isMorphPair =
+      prevIndex !== clamped &&
+      prevSlide &&
+      nextSlideEl &&
+      Boolean(prevSlide.dataset.morphGroup) &&
+      prevSlide.dataset.morphGroup === nextSlideEl.dataset.morphGroup;
 
     currentIndex = clamped;
 
     // Update global continuity tokens for GPU-accelerated ambient stage & SVG ribbon
+    body.dataset.transition = isMorphPair ? 'morph' : 'slide';
     body.dataset.direction = direction;
     body.dataset.slide = String(currentIndex);
     root.style.setProperty('--slide-index', String(currentIndex));
