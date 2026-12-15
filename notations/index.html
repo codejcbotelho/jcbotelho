@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <title>Anotações — Preparação Entrevista Gerência de Tecnologia</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #000000;
+      --border: #d4d4d4;
+      --border-strong: #000000;
+      --radius: 0px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      transition: none !important;
+      animation: none !important;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a,
+    a:link,
+    a:visited,
+    a:hover,
+    a:active {
+      color: var(--fg);
+      background-color: transparent;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 1px solid var(--border-strong);
+      outline-offset: 2px;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      background-color: var(--bg);
+      color: var(--fg);
+    }
+
+    .page-header {
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--border-strong);
+      margin-bottom: 32px;
+    }
+
+    .page-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+    }
+
+    .page-header h1 {
+      font-size: 26px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    .page-subtitle {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .index-nav {
+      padding: 20px;
+      border: 1px solid var(--border);
+      margin-bottom: 44px;
+      background-color: var(--bg);
+    }
+
+    .index-nav h2 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+
+    .index-list {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .index-list li {
+      margin-bottom: 6px;
+    }
+
+    .index-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .qa-item {
+      padding-top: 8px;
+      padding-bottom: 40px;
+      margin-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .qa-item:last-of-type {
+      border-bottom: 0;
+      margin-bottom: 0;
+    }
+
+    .qa-header {
+      margin-bottom: 20px;
+    }
+
+    .qa-num {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .qa-header h2 {
+      font-size: 22px;
+      line-height: 1.3;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .qa-block {
+      margin-bottom: 24px;
+    }
+
+    .qa-block h3 {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+
+    .qa-block p {
+      margin: 0 0 12px;
+    }
+
+    .qa-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .qa-block ul,
+    .qa-block ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .qa-block li {
+      margin-bottom: 8px;
+    }
+
+    .qa-block li:last-child {
+      margin-bottom: 0;
+    }
+
+    .spoken-script {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--border-strong);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      background-color: var(--bg);
+    }
+
+    .spoken-script h3 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+
+    .spoken-script p {
+      margin: 0 0 12px;
+    }
+
+    .spoken-script p:last-child {
+      margin-bottom: 0;
+    }
+
+    .back-to-top {
+      margin-top: 20px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 24px 16px 56px;
+      }
+
+      .page-header h1 {
+        font-size: 22px;
+      }
+
+      .qa-header h2 {
+        font-size: 19px;
+      }
+
+      .spoken-script {
+        padding: 14px 16px;
+      }
+    }
+
+    @media print {
+      .page {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .back-to-top {
+        display: none;
+      }
+
+      .qa-item {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body id="topo">
+  <div class="page">
+    <header class="page-header">
+      <p class="page-kicker">Material de Estudo Privado · Não Indexável</p>
+      <h1>Anotações — Entrevista de Gerência de Tecnologia</h1>
+      <p class="page-subtitle">João Claudio Botelho Rosa (JC Botelho) · Baseado no currículo e em /apresentacao</p>
+    </header>
+
+    <nav class="index-nav" aria-label="Lista de perguntas">
+      <h2>Índice de Perguntas</h2>
+      <ol class="index-list">
+        <li><a href="#item-01">O que é ser um gerente Itaú?</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <!-- ITEM 01 -->
+      <article class="qa-item" id="item-01">
+        <header class="qa-header">
+          <span class="qa-num">Item 01</span>
+          <h2>O que é ser um gerente Itaú?</h2>
+        </header>
+
+        <section class="spoken-script" aria-label="Roteiro sugerido de resposta">
+          <h3>Roteiro de Resposta (90 segundos · Tom Natural)</h3>
+          <p>
+            "Para mim, ser um Gerente Itaú é dar um salto de responsabilidade: deixar de olhar apenas para a excelência
+            da entrega do meu time e passar a responder pela conexão entre <strong>negócio, pessoas, cultura e
+              sustentabilidade do banco</strong>."
+          </p>
+          <p>
+            "Eu resumiria esse papel em três frentes muito claras:"
+          </p>
+          <p>
+            "Primeiro, <strong>olhar de dono para o cliente, sem fronteiras internas</strong>. O cliente não enxerga a
+            nossa estrutura organizacional — ele quer uma experiência simples, fluida e segura. Na prática, hoje eu vivo
+            muito isso conectando a Rede com a agenda Uma Só PJ. Ser gerente é justamente construir pontes entre
+            engenharia, produto, negócios e segurança para que a tecnologia seja alavanca real de resultado e eficiência,
+            não um silo."
+          </p>
+          <p>
+            "Segundo, <strong>escalar resultado através das pessoas</strong>. Ao longo da minha trajetória — desde quando
+            eu era instrutor até gerir mais de 80 pessoas aqui dentro — eu aprendi que liderança não é sobre centralizar
+            respostas, mas sobre dar contexto, segurança psicológica e direção clara para o time crescer. Como gerente, o
+            papel sobe um nível: é formar novos líderes e referências, cultivar diversidade de pensamento e manter a
+            barra alta de forma sustentável."
+          </p>
+          <p>
+            "E terceiro, <strong>ser guardião da cultura e da confiança do banco</strong>. No Itaú, ética e gestão de
+            risco não são burocracia — são o que sustenta o negócio no longo prazo. Por trabalhar há quase 5 anos com
+            segurança e regulatórios, eu acredito muito que o gerente precisa equilibrar coragem para inovar e
+            simplificar com rigor absoluto em segurança, compliance e tomada de decisão. Com humildade para reconhecer
+            que a gente não sabe tudo, mas com clareza para decidir, assumir o resultado e ir de turma."
+          </p>
+        </section>
+
+        <section class="qa-block">
+          <h3>O que a banca quer avaliar</h3>
+          <p>
+            Com ~8 anos dentro de casa (trilha <strong>Júnior → Pleno → Sênior → Coordenador</strong> entre Rede e
+            Itaú), a banca não quer a cartilha decorada da Cultura Itubers. Ela testa se você já fez a <strong>virada de
+              chave de Coordenador para Gerente</strong>: sair do foco tático do squad para atuar na altitude de
+            estratégia, impacto no negócio, multiplicação de líderes, influência transversal e tomada de decisão sob
+            ambiguidade.
+          </p>
+        </section>
+
+        <section class="qa-block">
+          <h3>Os 4 Pilares Conectados ao Seu Perfil</h3>
+          <ol>
+            <li>
+              <strong>Dono do negócio e do cliente, sem silos internos:</strong> tecnologia é o próprio produto bancário.
+              Evidência real: atuação em <em>Shared Experience PJ</em> e <em>Uma Só PJ</em> (Convivência Rede no IBPJ de
+              20% → 100% dos clientes; convergência do login Rede para o CIAM PJ).
+            </li>
+            <li>
+              <strong>Escalar resultado através de pessoas (formando líderes):</strong> não vencer centralizando execução,
+              mas desenvolvendo coordenadores e referências técnicas. Evidência real: origem como instrutor (2010–2015),
+              <strong>+80 pessoas sob gestão</strong>, <strong>+10 promoções desde 2022</strong> e <strong>+20
+                méritos</strong>.
+            </li>
+            <li>
+              <strong>Equilibrar inovação/eficiência com solidez, ética e confiança:</strong> entregar impacto
+              (pioneirismo AWS 2018, 12s → 300ms no login, 30s → 300ms no sumário atacado, 1,5MM de eficiência saindo do
+              AEM) sem nunca negociar ética ou risco (~5 anos em IAM, OTP multicanal +10k, CNPJ alfanumérico +20 APIs,
+              PCI, AR1344 +100 paths, +600 repos GitLab → GitHub).
+            </li>
+            <li>
+              <strong>Humildade intelectual e coragem para decidir:</strong> viver o "a gente não sabe tudo" fazendo as
+              perguntas certas, estimulando diversidade de perspectivas e assumindo responsabilidade pelas escolhas e
+              trade-offs difíceis.
+            </li>
+          </ol>
+        </section>
+
+        <section class="qa-block">
+          <h3>O que evitar dizer</h3>
+          <ul>
+            <li>Recitar os pilares da Cultura Itubers como lista decorada de slogans.</li>
+            <li>Descrever o papel como um "super coordenador" (foco em microgestão, backlog do dia a dia ou apagar
+              incêndios).</li>
+            <li>Separar Tecnologia de Negócio ("recebo a demanda do negócio e entrego"). No Itaú, o gerente de tecnologia
+              co-cria estratégia junto ao negócio.</li>
+          </ul>
+        </section>
+
+        <section class="qa-block">
+          <h3>Gancho com o /apresentacao</h3>
+          <p>
+            Conecta diretamente com os <strong>Slides 04 (Gestão, Pessoas e Influência)</strong> e <strong>05 (Futuro —
+              Rede + Uma Só PJ)</strong>, usando seus resultados como prova prática de que você já opera com mentalidade
+            de Gerente Itaú.
+          </p>
+        </section>
+
+        <p class="back-to-top"><a href="#topo">Voltar ao índice</a></p>
+      </article>
+    </main>
+  </div>
+</body>
+
+</html>

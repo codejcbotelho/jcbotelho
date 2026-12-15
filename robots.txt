@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /apresentacao/
 Disallow: /apresentacao
+Disallow: /notations/
+Disallow: /notations
 
 Sitemap: https://jcbotelho.com/sitemap.xml
 
